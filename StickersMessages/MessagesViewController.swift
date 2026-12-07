@@ -82,7 +82,7 @@ final class MessagesViewController: MSMessagesAppViewController {
         config.imagePadding = 6
         config.contentInsets = NSDirectionalEdgeInsets(top: 6, leading: 12, bottom: 6, trailing: 12)
         proNote.configuration = config
-        proNote.addAction(UIAction { [weak self] _ in self?.openPro() }, for: .primaryAction)
+        proNote.addAction(UIAction { [weak self] _ in self?.openPro() }, for: .primaryActionTriggered)
         proNote.accessibilityHint = "Opens the Stickers app to unlock Pro"
 
         // The note sits in a padded row; when hidden, the stack closes the gap.
