@@ -117,6 +117,7 @@ PACKS = [
         "id": "love", "title": "Love", "subtitle": "Hearts, hugs and sweet notes",
         "tint": "#F2559A", "top": "#FFE1EE", "bottom": "#FFF4F9", "ink": ["#FF6FAE", "#E0368A"],
         "tray": "Red heart",
+        "free": "all",
         "stickers": [
             sheet("Love-sheet-1.png", 0, "❤️ 🧸", "Love You", "love you teddy bear heart", label="Love You"),
             sheet("Love-sheet-1.png", 1, "💐 💕", "Lots of Love", "lots of love flowers tulips bouquet", label="Lots of Love"),
@@ -149,6 +150,7 @@ PACKS = [
         "id": "lovers", "title": "Lovers", "subtitle": "Cute love for two",
         "tint": "#C94F6D", "top": "#FDE4E7", "bottom": "#FFF5F6", "ink": ["#E57C93", "#A8364F"],
         "tray": "Revolving hearts", "banner_sticker": 7,
+        "free": "all",
         "stickers": [
             png("Lovers/sheet-1.png", "🧋 💕", "We Match", "we match bubble tea boba", count=15, index=1,
                 label="We Match"),
@@ -203,99 +205,10 @@ PACKS = [
         ],
     },
     {
-        "id": "poppy", "title": "Poppy", "subtitle": "A little penguin for every chat",
-        "tint": "#8E5CC9", "top": "#EFE4FB", "bottom": "#FAF5FF", "ink": ["#B58BE6", "#6E3FB0"],
-        "tray": "Penguin", "banner_sticker": 1,
-        "stickers": [
-            png("Poppy/01-thank-you.png", "🙏 💜", "Thank You", "thank you thanks penguin",
-                label="Thank You!"),
-            png("Poppy/sheet-1.png", "👋 💜", "Welcome", "welcome hi penguin", count=6, index=0,
-                label="Welcome"),
-            png("Poppy/sheet-1.png", "❤️ 🐧", "I Love You", "i love you heart penguin", count=6, index=1,
-                label="I Love You"),
-            png("Poppy/sheet-1.png", "☀️ ☕", "Good Morning", "good morning sun coffee penguin", count=6, index=2,
-                label="Good Morning"),
-            png("Poppy/sheet-1.png", "👋 😉", "Bye Bye", "bye bye goodbye wave penguin", count=6, index=3,
-                label="Bye Bye"),
-            png("Poppy/sheet-1.png", "🥺 💗", "I Miss You", "i miss you sad tissue penguin", count=6, index=4,
-                label="I Miss You"),
-            png("Poppy/sheet-1.png", "🤒 🌡️", "I Am Sick", "i am sick ill fever penguin", count=6, index=5,
-                label="I am Sick"),
-            png("Poppy/sheet-2.png", "😄 💕", "Happy", "happy joy penguin", count=6, index=0,
-                label="Happy"),
-            png("Poppy/sheet-2.png", "👋 😊", "Hello", "hello hi wave penguin", count=6, index=1,
-                label="Hello"),
-            png("Poppy/sheet-2.png", "👍 ✅", "Yes", "yes ok thumbs up penguin", count=6, index=2,
-                label="Yes"),
-            png("Poppy/sheet-2.png", "🙅 ❌", "No", "no nope penguin", count=6, index=3,
-                label="No"),
-            png("Poppy/sheet-2.png", "🙏 💗", "Grateful", "grateful thankful heart penguin", count=6, index=4,
-                label="Grateful"),
-            png("Poppy/sheet-2.png", "😴 🌙", "Sweet Dreams", "sweet dreams good night sleep penguin", count=6, index=5,
-                label="Sweet Dreams"),
-            png("Poppy/sheet-3.png", "😮 ✨", "Wow", "wow amazing surprised penguin", count=6, index=0, solid=250,
-                label="Wow!"),
-            png("Poppy/sheet-3.png", "🥺 🙏", "Please", "please pretty please penguin", count=6, index=1, solid=250,
-                label="Please"),
-            png("Poppy/sheet-3.png", "💪 ⭐", "I Can Do This", "i can do this strong hero penguin", count=6, index=2, solid=250,
-                label="I Can Do This!"),
-            png("Poppy/sheet-3.png", "🏆 👍", "Great Work", "great work well done trophy penguin", count=6, index=3, solid=250,
-                label="Great Work!"),
-            png("Poppy/sheet-3.png", "🤫 😉", "Shhh", "shh quiet secret penguin", count=6, index=4, solid=250,
-                label="Shhhhhh..."),
-            png("Poppy/sheet-3.png", "😢 💗", "Sorry", "sorry apology heart penguin", count=6, index=5, solid=250,
-                label="Sorry"),
-        ],
-    },
-    {
-        "id": "pip", "title": "Pip", "subtitle": "A happy blue penguin for every chat",
-        "tint": "#2F80ED", "top": "#E1F0FF", "bottom": "#F4FAFF", "ink": ["#5AA0F2", "#1C5FC2"],
-        "tray": "Blue heart", "banner_sticker": 0,
-        "stickers": [
-            png("Pip/01-pip.jpg", "🐧 💙", "Pip", "pip penguin hello cool",
-                label="Pip"),
-            png("Pip/sheet-1.png", "👋 💙", "Welcome", "welcome hi penguin", count=6, index=0,
-                label="Welcome"),
-            png("Pip/sheet-1.png", "❤️ 🐧", "I Love You", "i love you heart penguin", count=6, index=1,
-                label="I Love You"),
-            png("Pip/sheet-1.png", "☀️ ☕", "Good Morning", "good morning sun coffee penguin", count=6, index=2,
-                label="Good Morning"),
-            png("Pip/sheet-1.png", "👋 😉", "Bye Bye", "bye bye goodbye wave penguin", count=6, index=3,
-                label="Bye Bye"),
-            png("Pip/sheet-1.png", "🥺 ❤️", "I Miss You", "i miss you sad tissue penguin", count=6, index=4,
-                label="I Miss You"),
-            png("Pip/sheet-1.png", "🤒 🌡️", "I Am Sick", "i am sick ill fever penguin", count=6, index=5,
-                label="I am Sick"),
-            png("Pip/sheet-2.png", "😄 💕", "Happy", "happy joy penguin", count=6, index=0,
-                label="Happy"),
-            png("Pip/sheet-2.png", "👋 😊", "Hello", "hello hi wave penguin", count=6, index=1,
-                label="Hello"),
-            png("Pip/sheet-2.png", "👍 ✅", "Yes", "yes ok thumbs up penguin", count=6, index=2,
-                label="Yes"),
-            png("Pip/sheet-2.png", "🙅 ❌", "No", "no nope penguin", count=6, index=3,
-                label="No"),
-            png("Pip/sheet-2.png", "🙏 💗", "Grateful", "grateful thankful heart penguin", count=6, index=4,
-                label="Grateful"),
-            png("Pip/sheet-2.png", "😴 🌙", "Sweet Dreams", "sweet dreams good night sleep penguin", count=6, index=5,
-                label="Sweet Dreams"),
-            png("Pip/sheet-3.png", "😮 ✨", "Wow", "wow amazing surprised penguin", count=6, index=0, solid=250,
-                label="Wow!"),
-            png("Pip/sheet-3.png", "🥺 🙏", "Please", "please pretty please penguin", count=6, index=1, solid=250,
-                label="Please"),
-            png("Pip/sheet-3.png", "💪 ⭐", "I Can Do This", "i can do this strong hero penguin", count=6, index=2, solid=250,
-                label="I Can Do This!"),
-            png("Pip/sheet-3.png", "🏆 👍", "Great Work", "great work well done trophy penguin", count=6, index=3, solid=250,
-                label="Great Work!"),
-            png("Pip/sheet-3.png", "🤫 😉", "Shhh", "shh quiet secret penguin", count=6, index=4, solid=250,
-                label="Shhhhhh..."),
-            png("Pip/sheet-3.png", "😢 ❤️", "Sorry", "sorry apology heart penguin", count=6, index=5, solid=250,
-                label="Sorry"),
-        ],
-    },
-    {
         "id": "pippoppy", "title": "Pip & Poppy", "subtitle": "Two little penguins in love",
         "tint": "#7B61D9", "top": "#E8E6FF", "bottom": "#FDF2FA", "ink": ["#9C8CF0", "#5B3FC0"],
         "tray": "Sparkling heart", "banner_sticker": 0,
+        "free": "all",
         "stickers": [
             png("PipPoppy/sheet-1.png", "🐧 💕", "Pip & Poppy", "pip and poppy penguins hug love", count=6, index=0, solid=250,
                 label="Pip & Poppy"),
@@ -354,9 +267,102 @@ PACKS = [
         ],
     },
     {
+        "id": "poppy", "title": "Poppy", "subtitle": "A little penguin for every chat",
+        "tint": "#8E5CC9", "top": "#EFE4FB", "bottom": "#FAF5FF", "ink": ["#B58BE6", "#6E3FB0"],
+        "tray": "Penguin", "banner_sticker": 1,
+        "free": ["Welcome", "Hello", "I Love You", "Good Morning", "Thank You", "I Miss You"],
+        "stickers": [
+            png("Poppy/01-thank-you.png", "🙏 💜", "Thank You", "thank you thanks penguin",
+                label="Thank You!"),
+            png("Poppy/sheet-1.png", "👋 💜", "Welcome", "welcome hi penguin", count=6, index=0,
+                label="Welcome"),
+            png("Poppy/sheet-1.png", "❤️ 🐧", "I Love You", "i love you heart penguin", count=6, index=1,
+                label="I Love You"),
+            png("Poppy/sheet-1.png", "☀️ ☕", "Good Morning", "good morning sun coffee penguin", count=6, index=2,
+                label="Good Morning"),
+            png("Poppy/sheet-1.png", "👋 😉", "Bye Bye", "bye bye goodbye wave penguin", count=6, index=3,
+                label="Bye Bye"),
+            png("Poppy/sheet-1.png", "🥺 💗", "I Miss You", "i miss you sad tissue penguin", count=6, index=4,
+                label="I Miss You"),
+            png("Poppy/sheet-1.png", "🤒 🌡️", "I Am Sick", "i am sick ill fever penguin", count=6, index=5,
+                label="I am Sick"),
+            png("Poppy/sheet-2.png", "😄 💕", "Happy", "happy joy penguin", count=6, index=0,
+                label="Happy"),
+            png("Poppy/sheet-2.png", "👋 😊", "Hello", "hello hi wave penguin", count=6, index=1,
+                label="Hello"),
+            png("Poppy/sheet-2.png", "👍 ✅", "Yes", "yes ok thumbs up penguin", count=6, index=2,
+                label="Yes"),
+            png("Poppy/sheet-2.png", "🙅 ❌", "No", "no nope penguin", count=6, index=3,
+                label="No"),
+            png("Poppy/sheet-2.png", "🙏 💗", "Grateful", "grateful thankful heart penguin", count=6, index=4,
+                label="Grateful"),
+            png("Poppy/sheet-2.png", "😴 🌙", "Sweet Dreams", "sweet dreams good night sleep penguin", count=6, index=5,
+                label="Sweet Dreams"),
+            png("Poppy/sheet-3.png", "😮 ✨", "Wow", "wow amazing surprised penguin", count=6, index=0, solid=250,
+                label="Wow!"),
+            png("Poppy/sheet-3.png", "🥺 🙏", "Please", "please pretty please penguin", count=6, index=1, solid=250,
+                label="Please"),
+            png("Poppy/sheet-3.png", "💪 ⭐", "I Can Do This", "i can do this strong hero penguin", count=6, index=2, solid=250,
+                label="I Can Do This!"),
+            png("Poppy/sheet-3.png", "🏆 👍", "Great Work", "great work well done trophy penguin", count=6, index=3, solid=250,
+                label="Great Work!"),
+            png("Poppy/sheet-3.png", "🤫 😉", "Shhh", "shh quiet secret penguin", count=6, index=4, solid=250,
+                label="Shhhhhh..."),
+            png("Poppy/sheet-3.png", "😢 💗", "Sorry", "sorry apology heart penguin", count=6, index=5, solid=250,
+                label="Sorry"),
+        ],
+    },
+    {
+        "id": "pip", "title": "Pip", "subtitle": "A happy blue penguin for every chat",
+        "tint": "#2F80ED", "top": "#E1F0FF", "bottom": "#F4FAFF", "ink": ["#5AA0F2", "#1C5FC2"],
+        "tray": "Blue heart", "banner_sticker": 0,
+        "free": ["Pip", "Welcome", "Hello", "I Love You", "Good Morning", "I Miss You"],
+        "stickers": [
+            png("Pip/01-pip.jpg", "🐧 💙", "Pip", "pip penguin hello cool",
+                label="Pip"),
+            png("Pip/sheet-1.png", "👋 💙", "Welcome", "welcome hi penguin", count=6, index=0,
+                label="Welcome"),
+            png("Pip/sheet-1.png", "❤️ 🐧", "I Love You", "i love you heart penguin", count=6, index=1,
+                label="I Love You"),
+            png("Pip/sheet-1.png", "☀️ ☕", "Good Morning", "good morning sun coffee penguin", count=6, index=2,
+                label="Good Morning"),
+            png("Pip/sheet-1.png", "👋 😉", "Bye Bye", "bye bye goodbye wave penguin", count=6, index=3,
+                label="Bye Bye"),
+            png("Pip/sheet-1.png", "🥺 ❤️", "I Miss You", "i miss you sad tissue penguin", count=6, index=4,
+                label="I Miss You"),
+            png("Pip/sheet-1.png", "🤒 🌡️", "I Am Sick", "i am sick ill fever penguin", count=6, index=5,
+                label="I am Sick"),
+            png("Pip/sheet-2.png", "😄 💕", "Happy", "happy joy penguin", count=6, index=0,
+                label="Happy"),
+            png("Pip/sheet-2.png", "👋 😊", "Hello", "hello hi wave penguin", count=6, index=1,
+                label="Hello"),
+            png("Pip/sheet-2.png", "👍 ✅", "Yes", "yes ok thumbs up penguin", count=6, index=2,
+                label="Yes"),
+            png("Pip/sheet-2.png", "🙅 ❌", "No", "no nope penguin", count=6, index=3,
+                label="No"),
+            png("Pip/sheet-2.png", "🙏 💗", "Grateful", "grateful thankful heart penguin", count=6, index=4,
+                label="Grateful"),
+            png("Pip/sheet-2.png", "😴 🌙", "Sweet Dreams", "sweet dreams good night sleep penguin", count=6, index=5,
+                label="Sweet Dreams"),
+            png("Pip/sheet-3.png", "😮 ✨", "Wow", "wow amazing surprised penguin", count=6, index=0, solid=250,
+                label="Wow!"),
+            png("Pip/sheet-3.png", "🥺 🙏", "Please", "please pretty please penguin", count=6, index=1, solid=250,
+                label="Please"),
+            png("Pip/sheet-3.png", "💪 ⭐", "I Can Do This", "i can do this strong hero penguin", count=6, index=2, solid=250,
+                label="I Can Do This!"),
+            png("Pip/sheet-3.png", "🏆 👍", "Great Work", "great work well done trophy penguin", count=6, index=3, solid=250,
+                label="Great Work!"),
+            png("Pip/sheet-3.png", "🤫 😉", "Shhh", "shh quiet secret penguin", count=6, index=4, solid=250,
+                label="Shhhhhh..."),
+            png("Pip/sheet-3.png", "😢 ❤️", "Sorry", "sorry apology heart penguin", count=6, index=5, solid=250,
+                label="Sorry"),
+        ],
+    },
+    {
         "id": "couples", "title": "Couples", "subtitle": "Just the two of us",
         "tint": "#B5527A", "top": "#F8E1EA", "bottom": "#FDF3F6", "ink": ["#D67C9F", "#9E3E65"],
         "tray": "Two hearts", "banner_sticker": 0,
+        "free": ["Couple Hug", "Love You", "Couple Kiss", "Forever and Always", "Love You to the Moon and Back", "Better Together Heart"],
         "stickers": [
             png("Couples/sheet-1.png", "💑 💕", "Couple Hug", "couple hug love together", count=8, index=0,
                 description="A couple sitting close, seen from behind, with hearts around them"),
@@ -422,6 +428,7 @@ PACKS = [
         "id": "family", "title": "Family", "subtitle": "Home is where the heart is",
         "tint": "#4C97E8", "top": "#E0EEFF", "bottom": "#F2F8FF", "ink": ["#7CB8FF", "#3D7FE0"],
         "tray": "House with garden",
+        "free": ["Family Hug", "I Love My Family", "Love You Mom", "Love You Dad", "We Are Family", "Home Sweet Home"],
         "stickers": [
             png("Family/sheet-1.png", "👩 ❤️", "Love You Mom", "love you mom mother mum", label="Love you Mom", index=0),
             png("Family/sheet-1.png", "👨‍👩‍👧 ❤️", "Family", "family love heart", label="Family", index=1),
@@ -468,6 +475,7 @@ PACKS = [
         "id": "birthday", "title": "Birthday", "subtitle": "Make every birthday sparkle",
         "tint": "#F08A24", "top": "#FFF0D9", "bottom": "#FFF8EE", "ink": ["#FFB45C", "#E8781A"],
         "tray": "Birthday cake", "banner_sticker": 2,
+        "free": ["Happy Birthday", "Make a Wish", "Happy Birthday to You", "It's Your Day", "Cheers to You", "Let's Celebrate"],
         "stickers": [
             png("Birthday/sheet-1.png", "🎂 🎉", "Happy Birthday", "happy birthday hbd", count=9, index=0,
                 label="Happy Birthday!"),
@@ -517,6 +525,7 @@ PACKS = [
         "id": "sisters", "title": "Sisters", "subtitle": "Sister love, forever",
         "tint": "#F2805E", "top": "#FFE7DA", "bottom": "#FFF5EE", "ink": ["#FFA07A", "#EE5D7A"],
         "tray": "Crown",
+        "free": ["Sisters Forever", "Love You My Sisi", "My Best Sis Heart", "Best Sis in the World", "Sister Love Heart", "Sisters Are Forever Friends"],
         "stickers": [
             png("Sisters/01-love-you-my-sisi.png", "💖 👭", "Love You My Sisi", "love you my sisi sis sister hug",
                 label="Love you my Sisi"),
@@ -557,6 +566,7 @@ PACKS = [
         "id": "friendship", "title": "Friendship", "subtitle": "For your besties",
         "tint": "#A16AE8", "top": "#EEE2FF", "bottom": "#F8F3FF", "ink": ["#C084FC", "#8B3FD9"],
         "tray": "Hugging face",
+        "free": ["Best Friend", "Friends Forever", "Besties", "BFF Forever", "Love You Bestie", "Happy Friendship Day"],
         "stickers": [
             png("Friendship/01-bff-girls.png", "👭 💖", "BFF Girls", "bff best friends girls wink", label="BFF"),
             png("Friendship/02-friends-forever.png", "🤗 👭", "Friends Forever", "friends forever hug girls",
@@ -598,6 +608,7 @@ PACKS = [
         "id": "wishes", "title": "Celebrations", "subtitle": "For every special day",
         "tint": "#D9485F", "top": "#FDE3E7", "bottom": "#FFF4F5", "ink": ["#F27A8C", "#C2364D"],
         "tray": "Wrapped gift", "banner_sticker": 8,
+        "free": ["Happy New Year", "Merry Christmas", "Happy Diwali", "Happy Valentine's Day", "Happy Mother's Day", "Happy Anniversary"],
         "stickers": [
             png("Wishes/sheet-1.png", "👩 💐", "Happy Mother's Day", "happy mother's day mom mothers day", count=2, index=0,
                 label="Happy Mother's Day"),
@@ -655,6 +666,7 @@ PACKS = [
         "id": "goodwishes", "title": "Wishes", "subtitle": "Kind words for every moment",
         "tint": "#6C7BE0", "top": "#E6E9FD", "bottom": "#F5F6FF", "ink": ["#93A0F0", "#5563D0"],
         "tray": "Love letter", "banner_sticker": 0,
+        "free": ["Congratulations", "Thank You So Much", "Get Well Soon", "All the Best", "Best Wishes", "So Proud of You"],
         "stickers": [
             png("GoodWishes/sheet-1.png", "🎉 ⭐", "Congratulations", "congratulations congrats well done", count=6, index=2,
                 label="Congratulations!"),
@@ -686,6 +698,7 @@ PACKS = [
         "id": "feelings", "title": "Emotions", "subtitle": "Say how you feel",
         "tint": "#34B57E", "top": "#E0F7EA", "bottom": "#F3FCF6", "ink": ["#5AD39A", "#22A06B"],
         "tray": "Smiling face with smiling eyes",
+        "free": ["Happy Star", "Laughing Star", "Love Struck Star", "Crying Star", "Angry Star", "I Love You"],
         "stickers": [
             png("Emotions/sheet-1.png", "😉 💕", "Winking Star", "wink happy star cute", count=10, index=0,
                 description="A pink star with a bow winking happily among hearts"),
@@ -741,6 +754,7 @@ PACKS = [
         "id": "hearts", "title": "Hearts", "subtitle": "Cute hearts for every feeling",
         "tint": "#E0457B", "top": "#FFE3EE", "bottom": "#FFF6FA", "ink": ["#F27BA4", "#B8285C"],
         "tray": "Heart with ribbon", "banner_sticker": 6,
+        "free": ["Love You", "You're Special", "Thinking of You", "Big Hugs", "Keep Smiling", "Lots of Love"],
         "stickers": [
             png("Hearts/sheet-1.png", "👑 💗", "You're Special", "youre special crown heart", count=6, index=0,
                 label="You're Special"),
@@ -790,6 +804,7 @@ PACKS = [
         "id": "encouragement", "title": "Encouragement", "subtitle": "Cheer someone on",
         "tint": "#1FA59A", "top": "#DDF6F2", "bottom": "#F1FBF9", "ink": ["#4CC9B9", "#169184"],
         "tray": "Glowing star", "banner_sticker": 0,
+        "free": ["You Did It", "Keep Going", "You Are Amazing", "Good Job", "Well Done", "So Proud of You"],
         "stickers": [
             png("Encouragement/sheet-1.png", "🎉 🐻", "You Did It", "you did it bear", count=12, index=0,
                 label="YOU DID IT!"),
@@ -845,6 +860,7 @@ PACKS = [
         "id": "inspire", "title": "Inspire", "subtitle": "Kind words to lift every day",
         "tint": "#9B59B6", "top": "#F3E6FA", "bottom": "#FFFBEA", "ink": ["#C38BDB", "#7A3B98"],
         "tray": "Rainbow", "banner_sticker": 0,
+        "free": ["You've Got This", "Stay Positive", "Believe in Your Dreams", "You Are Enough", "Keep Going", "Good Vibes Only"],
         "stickers": [
             png("Inspire/sheet-1.png", "💪 ✨", "You've Got This", "youve got this you can do it", count=6, index=0,
                 label="You've Got This!"),
@@ -900,6 +916,7 @@ PACKS = [
         "id": "selfcare", "title": "Self-Love & Self-Care", "subtitle": "Me time, every time",
         "tint": "#E5579E", "top": "#FCE3F3", "bottom": "#FFF3FA", "ink": ["#F48FC5", "#B45BE0"],
         "tray": "Lotus",
+        "free": ["Self Care", "Self Love", "Me Time", "Relax", "Drink Water", "Just Breathe"],
         "stickers": [
             png("SelfCare/sheet-1.png", "🧘‍♀️ 💕", "Yoga Time", "yoga time exercise", count=17, index=0,
                 label="Yoga Time"),
@@ -1473,6 +1490,26 @@ def write_messages_icon(icon: Image.Image) -> None:
 
 # --------------------------------------------------------------------------- main
 
+FREE_PER_CATEGORY = 6          # Pro categories: the first 6 stickers are free, the rest need Pro.
+
+
+def ordered_specs(pack):
+    """The pack's stickers in app order, each with its "free" flag.
+    `"free": "all"` keeps every sticker free. Otherwise "free" names the free stickers:
+    they come first, in that order, and the others follow in their original order (Pro)."""
+    specs = pack["stickers"]
+    if pack["free"] == "all":
+        return [dict(spec, free=True) for spec in specs]
+    names = [spec["name"] for spec in specs]
+    assert len(pack["free"]) == FREE_PER_CATEGORY, f"{pack['id']}: pick {FREE_PER_CATEGORY} free stickers"
+    assert len(set(names)) == len(names), f"{pack['id']}: sticker names must be unique"
+    missing = [name for name in pack["free"] if name not in names]
+    assert not missing, f"{pack['id']}: free stickers not found: {missing}"
+    free = [dict(specs[names.index(name)], free=True) for name in pack["free"]]
+    pro = [dict(spec, free=False) for spec in specs if spec["name"] not in pack["free"]]
+    return free + pro
+
+
 def main() -> None:
     reference = Image.open(DESIGN / "LandingPage-reference.png").convert("RGB")
 
@@ -1485,10 +1522,14 @@ def main() -> None:
     seen = set()
     for pack in PACKS:
         assert 3 <= len(pack["stickers"]) <= 30, "WhatsApp packs need 3...30 stickers"
+        assert "free" in pack, f"{pack['id']}: say which stickers are free (\"all\" or {FREE_PER_CATEGORY} names)"
         stickers = []
         images = []
         aspects = []
-        for spec in pack["stickers"]:
+        specs = ordered_specs(pack)
+        # The banner is picked by its place in the list as written above; find it after reordering.
+        banner_name = pack["stickers"][pack["banner_sticker"]]["name"] if "banner_sticker" in pack else None
+        for spec in specs:
             slug = spec["name"].lower().replace("!", "").replace("'", "").replace("+", "and").replace("&", "and").replace("-", " ").replace("  ", " ").replace(" ", "-")
             sticker_id = f"{pack['id']}-{slug}"
             # The id is a file name and part of a URL, so keep it to a-z, 0-9 and "-".
@@ -1535,6 +1576,7 @@ def main() -> None:
                 "keywords": spec["keywords"].split(),
                 "accessibilityText": accessibility[:125],
                 "artBox": art_box,
+                "free": spec["free"],
                 "source": source,
             })
             print(f"  {sticker_id:<34} png {png_size // 1024:>3} KB   webp {webp_size // 1024:>3} KB")
@@ -1557,7 +1599,7 @@ def main() -> None:
         if pack["id"] in BANNER_BOXES:
             image_set(f"Banner-{pack['id']}", reference.crop(BANNER_BOXES[pack["id"]]))
         else:
-            image_set(f"Banner-{pack['id']}", sticker_banner(images[pack["banner_sticker"]], pack))
+            image_set(f"Banner-{pack['id']}", sticker_banner(images[[sp["name"] for sp in specs].index(banner_name)], pack))
 
     write_json(LIBRARY / "catalog.json", catalog)
 

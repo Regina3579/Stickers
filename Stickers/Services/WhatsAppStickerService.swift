@@ -39,11 +39,14 @@ enum WhatsAppStickerService {
         UIApplication.shared.canOpenURL(schemeURL)
     }
 
+    /// Adds the stickers someone can use: the whole pack with Pro, else only its free stickers.
+    /// After buying Pro, adding the pack again updates it in WhatsApp (same identifier).
     @MainActor
-    static func add(_ pack: StickerPack, publisher: String) async throws {
+    static func add(_ pack: StickerPack, publisher: String, hasPro: Bool) async throws {
         guard isWhatsAppInstalled else { throw ImportError.whatsAppNotInstalled }
+        let stickers = pack.usableStickers(hasPro: hasPro)
         let data = try await Task.detached(priority: .userInitiated) {
-            try WhatsAppStickerService.payload(for: pack, publisher: publisher)
+            try WhatsAppStickerService.payload(for: pack, stickers: stickers, publisher: publisher)
         }.value
         UIPasteboard.general.setItems(
             [[pasteboardType: data]],
@@ -52,15 +55,15 @@ enum WhatsAppStickerService {
     }
 
     /// Builds the JSON payload WhatsApp expects. Sticker images are WebP, the tray icon is PNG.
-    static func payload(for pack: StickerPack, publisher: String) throws -> Data {
-        guard stickerCountRange.contains(pack.stickers.count) else {
+    static func payload(for pack: StickerPack, stickers packStickers: [Sticker], publisher: String) throws -> Data {
+        guard stickerCountRange.contains(packStickers.count) else {
             throw ImportError.invalidPack("A pack needs 3 to 30 stickers.")
         }
         guard let trayURL = pack.trayURL, let tray = try? Data(contentsOf: trayURL), tray.count <= maxTrayBytes else {
             throw ImportError.invalidPack("The tray icon is missing or too large.")
         }
 
-        let stickers: [[String: Any]] = try pack.stickers.map { sticker -> [String: Any] in
+        let stickers: [[String: Any]] = try packStickers.map { sticker -> [String: Any] in
             guard let url = sticker.webpURL, let image = try? Data(contentsOf: url), image.count <= maxStickerBytes else {
                 throw ImportError.invalidPack("“\(sticker.name)” is missing or too large.")
             }
@@ -97,13 +100,13 @@ final class WhatsAppImporter: ObservableObject {
     @Published private(set) var errorMessage = ""
     @Published private(set) var isWorking = false
 
-    func add(_ pack: StickerPack) {
+    func add(_ pack: StickerPack, hasPro: Bool) {
         guard !isWorking else { return }
         isWorking = true
         Task {
             defer { isWorking = false }
             do {
-                try await WhatsAppStickerService.add(pack, publisher: StickerCatalog.shared.publisher)
+                try await WhatsAppStickerService.add(pack, publisher: StickerCatalog.shared.publisher, hasPro: hasPro)
             } catch {
                 errorMessage = error.localizedDescription
                 showingError = true

@@ -3,12 +3,17 @@ import UIKit
 
 /// The "Stickers" iMessage app. People pick a category, then tap a sticker to add it
 /// to their message or touch, hold and drag it onto any chat bubble.
+/// Without Stickers Pro, a category shows only its free stickers, plus a note that opens Pro.
 final class MessagesViewController: MSMessagesAppViewController {
     private let catalog = StickerCatalog.shared
     private let browser = PackStickerBrowserViewController(stickerSize: .regular)
     private let chipScrollView = UIScrollView()
     private let chipStack = UIStackView()
+    private let contentStack = UIStackView()
+    private let proNote = UIButton(type: .system)
     private var chipButtons: [UIButton] = []
+    private var hasPro = ProAccess.cachedHasPro
+    private var selectedIndex = 0
 
     private static let lastPackKey = "lastSelectedPackIndex"
 
@@ -19,6 +24,21 @@ final class MessagesViewController: MSMessagesAppViewController {
         setUpBrowser()
         let saved = UserDefaults.standard.integer(forKey: Self.lastPackKey)
         select(catalog.packs.indices.contains(saved) ? saved : 0)
+    }
+
+    override func willBecomeActive(with conversation: MSConversation) {
+        super.willBecomeActive(with: conversation)
+        refreshPro()
+    }
+
+    /// Asks StoreKit again: Pro may have been bought in the app since this view was made.
+    private func refreshPro() {
+        Task { @MainActor in
+            let owned = await ProAccess.checkHasPro()
+            guard owned != hasPro else { return }
+            hasPro = owned
+            select(selectedIndex)
+        }
     }
 
     private func setUpChips() {
@@ -54,26 +74,65 @@ final class MessagesViewController: MSMessagesAppViewController {
     }
 
     private func setUpBrowser() {
+        var config = UIButton.Configuration.tinted()
+        config.cornerStyle = .capsule
+        config.baseBackgroundColor = UIColor(hex: "#F39A1E")
+        config.baseForegroundColor = UIColor(hex: "#9A5A00")
+        config.image = UIImage(systemName: "crown.fill")
+        config.imagePadding = 6
+        config.contentInsets = NSDirectionalEdgeInsets(top: 6, leading: 12, bottom: 6, trailing: 12)
+        proNote.configuration = config
+        proNote.addAction(UIAction { [weak self] _ in self?.openPro() }, for: .primaryAction)
+        proNote.accessibilityHint = "Opens the Stickers app to unlock Pro"
+
+        // The note sits in a padded row; when hidden, the stack closes the gap.
+        let noteRow = UIStackView(arrangedSubviews: [proNote])
+        noteRow.isLayoutMarginsRelativeArrangement = true
+        noteRow.directionalLayoutMargins = NSDirectionalEdgeInsets(top: 0, leading: 12, bottom: 0, trailing: 12)
+
         addChild(browser)
-        browser.view.translatesAutoresizingMaskIntoConstraints = false
-        view.addSubview(browser.view)
+        contentStack.axis = .vertical
+        contentStack.spacing = 6
+        contentStack.translatesAutoresizingMaskIntoConstraints = false
+        contentStack.addArrangedSubview(noteRow)
+        contentStack.addArrangedSubview(browser.view)
+        view.addSubview(contentStack)
         NSLayoutConstraint.activate([
-            browser.view.topAnchor.constraint(equalTo: chipScrollView.bottomAnchor, constant: 4),
-            browser.view.leadingAnchor.constraint(equalTo: view.leadingAnchor),
-            browser.view.trailingAnchor.constraint(equalTo: view.trailingAnchor),
-            browser.view.bottomAnchor.constraint(equalTo: view.bottomAnchor),
+            contentStack.topAnchor.constraint(equalTo: chipScrollView.bottomAnchor, constant: 6),
+            contentStack.leadingAnchor.constraint(equalTo: view.leadingAnchor),
+            contentStack.trailingAnchor.constraint(equalTo: view.trailingAnchor),
+            contentStack.bottomAnchor.constraint(equalTo: view.bottomAnchor),
         ])
         browser.didMove(toParent: self)
     }
 
+    /// Shows "N more stickers with Pro" for a category whose Pro stickers are locked.
+    private func updateProNote(for pack: StickerPack) {
+        let locked = hasPro ? 0 : pack.proStickers.count
+        proNote.superview?.isHidden = locked == 0
+        guard locked > 0, var config = proNote.configuration else { return }
+        let base = UIFont.systemFont(ofSize: 14, weight: .semibold)
+        var title = AttributedString("\(locked) more stickers with Pro · Unlock")
+        title.uiKit.font = base.fontDescriptor.withDesign(.rounded).map { UIFont(descriptor: $0, size: 14) } ?? base
+        config.attributedTitle = title
+        proNote.configuration = config
+    }
+
+    /// Opens the Stickers app on its Pro screen. (Purchases happen in the app.)
+    private func openPro() {
+        extensionContext?.open(ProAccess.unlockURL, completionHandler: nil)
+    }
+
     private func select(_ index: Int) {
         guard catalog.packs.indices.contains(index) else { return }
+        selectedIndex = index
         UserDefaults.standard.set(index, forKey: Self.lastPackKey)
         for (i, button) in chipButtons.enumerated() {
             button.configuration = chipConfiguration(for: catalog.packs[i], selected: i == index)
             button.accessibilityTraits = i == index ? [.button, .selected] : .button
         }
-        browser.show(catalog.packs[index])
+        browser.show(catalog.packs[index], hasPro: hasPro)
+        updateProNote(for: catalog.packs[index])
         let chip = chipButtons[index]
         chipScrollView.scrollRectToVisible(chip.frame.insetBy(dx: -24, dy: 0), animated: true)
     }
@@ -103,16 +162,17 @@ final class PackStickerBrowserViewController: MSStickerBrowserViewController {
         stickerBrowserView.backgroundColor = .clear
     }
 
-    func show(_ pack: StickerPack) {
-        if let cached = cache[pack.id] {
+    func show(_ pack: StickerPack, hasPro: Bool) {
+        let key = "\(pack.id)|\(hasPro)"
+        if let cached = cache[key] {
             stickers = cached
         } else {
-            stickers = pack.stickers.compactMap { sticker in
+            stickers = pack.usableStickers(hasPro: hasPro).compactMap { sticker in
                 guard let url = sticker.pngURL else { return nil }
                 return try? MSSticker(contentsOfFileURL: url,
                                       localizedDescription: String(sticker.accessibilityText.prefix(150)))
             }
-            cache[pack.id] = stickers
+            cache[key] = stickers
         }
         stickerBrowserView.reloadData()
         stickerBrowserView.setContentOffset(.zero, animated: false)

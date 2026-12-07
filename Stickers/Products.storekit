@@ -1,0 +1,38 @@
+{
+  "identifier" : "5D3C9A41",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "6740000001",
+      "localizations" : [
+        {
+          "description" : "Unlock every sticker in every category.",
+          "displayName" : "Stickers Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.regina.stickers.pro",
+      "referenceName" : "Stickers Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

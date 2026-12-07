@@ -22,25 +22,58 @@ struct StickerGrid: View {
 
 /// One sticker. Tap copies it, touch and hold shows a menu, and it can be dragged
 /// straight into WhatsApp, iMessage or any app that accepts images.
+/// A Pro sticker without the Pro purchase is shown faded with a lock; tapping it opens Pro.
 struct StickerTile: View {
     let sticker: Sticker
     var wide = false
 
     @EnvironmentObject private var toast: ToastCenter
+    @EnvironmentObject private var pro: ProStore
     @State private var showingPreview = false
 
+    private var isLocked: Bool { sticker.isLocked(hasPro: pro.hasPro) }
+
     var body: some View {
-        // A wide tile zooms to the artwork, so the empty space around a wide sticker is cropped
-        // but a taller sticker is never cut.
+        if isLocked {
+            lockedTile
+        } else {
+            unlockedTile
+        }
+    }
+
+    private var tileShape: RoundedRectangle {
+        RoundedRectangle(cornerRadius: 22, style: .continuous)
+    }
+
+    /// A wide tile zooms to the artwork, so the empty space around a wide sticker is cropped
+    /// but a taller sticker is never cut.
+    private func artwork() -> some View {
         Color.clear
             .aspectRatio(wide ? 4 / 3 : 1, contentMode: .fit)
             .overlay(StickerImageView(sticker: sticker, maxPixel: wide ? 512 : 360, zoomToArt: wide))
             .clipped()
             .padding(wide ? 4 : 8)
             .frame(maxWidth: .infinity)
-            .background(.white.opacity(0.75), in: RoundedRectangle(cornerRadius: 22, style: .continuous))
-            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(.white, lineWidth: 1.5))
-            .contentShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+            .background(.white.opacity(0.75), in: tileShape)
+            .overlay(tileShape.stroke(.white, lineWidth: 1.5))
+            .contentShape(tileShape)
+    }
+
+    private var lockedTile: some View {
+        artwork()
+            .opacity(0.55)
+            .overlay(alignment: .topTrailing) {
+                ProLockBadge().padding(6)
+            }
+            .onTapGesture { pro.showingPaywall = true }
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel("\(sticker.name), Pro sticker, locked")
+            .accessibilityAddTraits(.isButton)
+            .accessibilityHint("Shows Stickers Pro")
+    }
+
+    private var unlockedTile: some View {
+        artwork()
             .onTapGesture(perform: copy)
             .onDrag { sticker.dragItemProvider() }
             .contextMenu {

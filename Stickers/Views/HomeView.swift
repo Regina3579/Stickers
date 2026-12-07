@@ -2,6 +2,7 @@ import SwiftUI
 
 /// Landing page: hero banner, search and one card per sticker category.
 struct HomeView: View {
+    @EnvironmentObject private var pro: ProStore
     @State private var query = ""
     @FocusState private var isSearching: Bool
 
@@ -18,6 +19,9 @@ struct HomeView: View {
                     .padding(.bottom, 4)
 
                 if trimmedQuery.isEmpty {
+                    if !pro.hasPro {
+                        ProBanner { pro.showingPaywall = true }
+                    }
                     ForEach(catalog.packs) { pack in
                         CategoryCard(pack: pack)
                     }
@@ -50,6 +54,47 @@ private struct HeroHeader: View {
                                        .init(color: .black.opacity(0), location: 1)],
                                startPoint: .top, endPoint: .bottom))
             .accessibilityLabel("Stickers. Express more with cute stickers.")
+    }
+}
+
+/// "Get Stickers Pro" card above the categories, shown until Pro is bought.
+private struct ProBanner: View {
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            HStack(spacing: 12) {
+                Image(systemName: "crown.fill")
+                    .font(.system(size: 24))
+                    .foregroundStyle(.white)
+                    .frame(width: 46, height: 46)
+                    .background(Circle().fill(LinearGradient(colors: [Color(hex: "#FFC94D"), Color(hex: "#F39A1E")],
+                                                             startPoint: .top, endPoint: .bottom)))
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Get Stickers Pro")
+                        .font(Theme.rounded(.headline))
+                        .foregroundStyle(Theme.ink)
+                    Text("Unlock every sticker in every category")
+                        .font(Theme.rounded(.footnote, .medium))
+                        .foregroundStyle(Theme.secondaryInk)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right")
+                    .font(.system(size: 15, weight: .bold))
+                    .foregroundStyle(Color(hex: "#F39A1E"))
+            }
+            .padding(12)
+            .background(
+                RoundedRectangle(cornerRadius: 26, style: .continuous)
+                    .fill(LinearGradient(colors: [Color(hex: "#FFF3D6"), Color(hex: "#FFFAEE")],
+                                         startPoint: .topLeading, endPoint: .bottomTrailing))
+                    .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
+                        .stroke(.white.opacity(0.9), lineWidth: 1.5))
+                    .shadow(color: Color(hex: "#F39A1E").opacity(0.18), radius: 10, y: 4))
+        }
+        .buttonStyle(PressableStyle())
+        .padding(.horizontal, 16)
+        .accessibilityHint("Shows Stickers Pro")
     }
 }
 

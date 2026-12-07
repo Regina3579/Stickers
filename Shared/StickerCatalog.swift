@@ -11,6 +11,13 @@ struct Sticker: Decodable, Identifiable, Hashable, Sendable {
     let accessibilityText: String
     /// Where the artwork sits in the square image, as fractions: [x, y, width, height].
     let artBox: [Double]?
+    /// False for a Pro sticker (needs the "Stickers Pro" purchase). Missing means free.
+    let free: Bool?
+
+    var isFree: Bool { free ?? true }
+
+    /// True when this sticker can't be used yet: a Pro sticker and no Pro purchase.
+    func isLocked(hasPro: Bool) -> Bool { !hasPro && !isFree }
 
     /// The artwork's area in unit coordinates (the whole image if unknown).
     var artRect: CGRect {
@@ -47,6 +54,16 @@ struct StickerPack: Decodable, Identifiable, Hashable, Sendable {
     /// True when the stickers are wide (text next to a character). The app shows them 2 per row.
     let wideStickers: Bool
     let stickers: [Sticker]
+
+    /// Love, Lovers and Pip & Poppy are free. Other categories have 6 free stickers, then Pro ones.
+    var isAllFree: Bool { stickers.allSatisfy(\.isFree) }
+    var freeStickers: [Sticker] { stickers.filter(\.isFree) }
+    var proStickers: [Sticker] { stickers.filter { !$0.isFree } }
+
+    /// The stickers someone can use now: all of them with Pro, else only the free ones.
+    func usableStickers(hasPro: Bool) -> [Sticker] {
+        hasPro ? stickers : freeStickers
+    }
 
     var trayURL: URL? { StickerCatalog.libraryURL(for: "tray/\(id).png") }
     var tint: Color { Color(hex: colors.tint) }

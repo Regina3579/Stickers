@@ -7,6 +7,7 @@ struct CategoryCard: View {
 
     static let tileHeight: CGFloat = 56
 
+    @EnvironmentObject private var pro: ProStore
     @StateObject private var importer = WhatsAppImporter()
     @State private var showingIMessageHelp = false
 
@@ -18,6 +19,12 @@ struct CategoryCard: View {
             : pack.title.replacingOccurrences(of: " ", with: "\n")
     }
 
+    private var accessibilityTitle: String {
+        if pack.isAllFree { return "\(pack.title), \(pack.stickers.count) stickers, all free" }
+        if pro.hasPro { return "\(pack.title), \(pack.stickers.count) stickers" }
+        return "\(pack.title), \(pack.stickers.count) stickers, \(pack.freeStickers.count) free"
+    }
+
     var body: some View {
         ZStack(alignment: .trailing) {
             NavigationLink(value: pack) {
@@ -27,6 +34,12 @@ struct CategoryCard: View {
                         .scaledToFill()
                         .frame(width: Self.tileHeight, height: Self.tileHeight)
                         .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+                        .overlay(alignment: .bottom) {
+                            // FREE on the free categories; PRO until Pro is bought on the others.
+                            if pack.isAllFree || !pro.hasPro {
+                                CategoryTag(isFree: pack.isAllFree).offset(y: 5)
+                            }
+                        }
                         .accessibilityHidden(true)
 
                     Text(shortLinesTitle)
@@ -53,14 +66,23 @@ struct CategoryCard: View {
                         .shadow(color: pack.tint.opacity(0.18), radius: 10, y: 4))
             }
             .buttonStyle(PressableStyle())
-            .accessibilityLabel("\(pack.title), \(pack.stickers.count) stickers")
+            .accessibilityLabel(accessibilityTitle)
             .accessibilityHint("Opens the category")
 
             Menu {
                 Button {
-                    importer.add(pack)
+                    importer.add(pack, hasPro: pro.hasPro)
                 } label: {
-                    Label("Add to WhatsApp", systemImage: "plus.bubble")
+                    Label(pack.isAllFree || pro.hasPro ? "Add to WhatsApp"
+                                                       : "Add \(pack.freeStickers.count) Free to WhatsApp",
+                          systemImage: "plus.bubble")
+                }
+                if !pack.isAllFree && !pro.hasPro {
+                    Button {
+                        pro.showingPaywall = true
+                    } label: {
+                        Label("Unlock All with Pro", systemImage: "crown")
+                    }
                 }
                 Button {
                     showingIMessageHelp = true
