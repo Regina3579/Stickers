@@ -6162,26 +6162,28 @@
           "source": "Owner artwork (GoodWishes/sheet-1.png)"
         },
         {
-          "id": "goodwishes-congratulations-star",
-          "name": "Congratulations Star",
+          "id": "goodwishes-congrats-trophy",
+          "name": "Congrats Trophy",
           "emojis": [
-            "🎉",
-            "⭐"
+            "🏆",
+            "🎁"
           ],
           "keywords": [
-            "congratulations",
             "congrats",
-            "star"
+            "congratulations",
+            "trophy",
+            "gift",
+            "win"
           ],
-          "accessibilityText": "Sticker with text that reads \"Congratulations!\" in English",
+          "accessibilityText": "Sticker with text that reads \"Congrats!\" in English",
           "artBox": [
             0.0,
-            0.1992,
+            0.0254,
             1.0,
-            0.5996
+            0.9473
           ],
           "free": false,
-          "source": "Owner artwork (GoodWishes/sheet-2.png)"
+          "source": "Owner artwork (GoodWishes/congrats-trophy.png)"
         },
         {
           "id": "goodwishes-congrats",
