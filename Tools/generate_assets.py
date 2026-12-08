@@ -1422,6 +1422,35 @@ def image_set(name: str, img: Image.Image, scale: str = "2x") -> None:
     })
 
 
+# --------------------------------------------------------------------------- launch screen
+
+def soft_crop(img: Image.Image, box, edge: int, holes=()) -> Image.Image:
+    """Crops `box` with feathered edges, so it blends into the app background.
+    `holes` are polygons in sheet pixels that are faded out (parts of other artwork)."""
+    crop = img.crop(box).convert("RGBA")
+    w, h = crop.size
+    mask = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(mask).rectangle([edge, edge, w - 1 - edge, h - 1 - edge], fill=255)
+    mask = mask.filter(ImageFilter.GaussianBlur(edge / 2))
+    if holes:
+        hole_mask = Image.new("L", (w, h), 255)
+        for poly in holes:
+            ImageDraw.Draw(hole_mask).polygon([(x - box[0], y - box[1]) for x, y in poly], fill=0)
+        mask = ImageChops.multiply(mask, hole_mask.filter(ImageFilter.GaussianBlur(5)))
+    crop.putalpha(mask)
+    return crop
+
+
+def splash_images(reference: Image.Image) -> None:
+    """The launch screen shows the hero art in portrait: the "Stickers" title on top and the
+    girl with her puppy below. Both come from the hero banner of the landing page design."""
+    image_set("SplashTitle", soft_crop(reference, (440, 125, 845, 410), 28,
+                                       holes=[[(440, 300), (515, 300), (515, 410), (440, 410)]]))  # puppy's ear
+    image_set("SplashCharacter", soft_crop(reference, (0, 40, 542, 460), 34,
+                                           holes=[[(452, 40), (542, 40), (542, 347), (486, 340),
+                                                   (462, 320), (452, 302)]]))  # the "S" of the title
+
+
 # --------------------------------------------------------------------------- icons
 
 def app_icon() -> Image.Image:
@@ -1605,6 +1634,7 @@ def main() -> None:
 
     image_set("Hero", reference.crop(HERO_BOX))
     image_set("CloudsFooter", reference.crop(CLOUDS_BOX))
+    splash_images(reference)
 
     icon = app_icon()
     write_app_icon(icon)

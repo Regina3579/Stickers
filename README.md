@@ -57,6 +57,7 @@ All artwork is your own. 156 stickers are free and 227 need **Stickers Pro**.
 
 | Action | What happens |
 |---|---|
+| Open the app | A splash with the girl and her puppy and a loading bar (2.5 seconds), then a sticker intro: 10 stickers from the main categories pop in one by one. **Next** opens the home screen. |
 | Tap a category | Opens all stickers in that category. |
 | Tap a sticker | Copies it as a transparent PNG. Paste it in any chat. |
 | Touch, hold and drag a sticker | Drops it into another app. On iPhone, keep holding and switch apps with your other hand. On iPad, use Split View. |
@@ -101,7 +102,7 @@ then tap a sticker to send it, or drag it onto any message bubble (peel and stic
 Stickers.xcodeproj
 Stickers/                     Main app (SwiftUI)
   App/          StickersApp.swift, Theme.swift
-  Views/        HomeView (landing page), CategoryCard, PackDetailView,
+  Views/        LaunchViews (splash, sticker intro), HomeView (landing page), CategoryCard, PackDetailView,
                 StickerGrid (tile, preview, lock), IMessageHelpSheet, ProPaywallView
   Services/     StickerSharing (copy, drag, share), WhatsAppStickerService,
                 StickerImageLoader (downsampled, cached images), ToastCenter,

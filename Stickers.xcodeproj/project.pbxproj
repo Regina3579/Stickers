@@ -31,6 +31,7 @@
 		79DB7A615585849A29E6C045 /* ProAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CB89BA91880C3C38C61AF45 /* ProAccess.swift */; };
 		09FC2D611523CD29DBE7720C /* ProStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D31EB8C02FFE1C2D63ECD5DC /* ProStore.swift */; };
 		F9F10DD534D06D8E59DE0085 /* ProPaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87611CCBCCFBF7033DB292FF /* ProPaywallView.swift */; };
+		7845CD8DCCBAF7F241791134 /* LaunchViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4F63C905455A4843A7D52CE /* LaunchViews.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -83,6 +84,7 @@
 		D31EB8C02FFE1C2D63ECD5DC /* ProStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProStore.swift; sourceTree = "<group>"; };
 		87611CCBCCFBF7033DB292FF /* ProPaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProPaywallView.swift; sourceTree = "<group>"; };
 		CBA3693E16A01EA86CEE0C35 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
+		C4F63C905455A4843A7D52CE /* LaunchViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchViews.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -159,6 +161,7 @@
 		AB53D634FEDCFDAF3C251C68 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				C4F63C905455A4843A7D52CE /* LaunchViews.swift */,
 				86E7960A9847A0D137F7F806 /* HomeView.swift */,
 				4434EF39B91D72A94747DCE1 /* CategoryCard.swift */,
 				5F77A5B24B3159CD9C93A020 /* PackDetailView.swift */,
@@ -295,6 +298,7 @@
 			files = (
 				A3F94B6CE8B6CFBF22AE3A66 /* StickersApp.swift in Sources */,
 				D9872995C227E29EC3A40F4F /* Theme.swift in Sources */,
+				7845CD8DCCBAF7F241791134 /* LaunchViews.swift in Sources */,
 				7DFD9D35084BED2BBE00A74C /* HomeView.swift in Sources */,
 				DF6ED71FB7FD4B571DABEBFA /* CategoryCard.swift in Sources */,
 				1F4B3631855AF040AB3C1FEF /* PackDetailView.swift in Sources */,
