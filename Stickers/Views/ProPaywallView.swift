@@ -140,3 +140,29 @@ struct ProLockBadge: View {
             .accessibilityHidden(true)
     }
 }
+
+/// Small gold "Pro" crown that opens Stickers Pro. Shown on the intro page; hidden once Pro is bought.
+struct ProCrownButton: View {
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            HStack(spacing: 4) {
+                Image(systemName: "crown.fill")
+                    .font(.system(size: 12, weight: .bold))
+                Text("Pro")
+                    .font(Theme.rounded(.caption, .heavy))
+            }
+            .foregroundStyle(.white)
+            .padding(.horizontal, 10)
+            .padding(.vertical, 5)
+            .background(Capsule().fill(LinearGradient(colors: [Color(hex: "#FFC94D"), Color(hex: "#F39A1E")],
+                                                     startPoint: .top, endPoint: .bottom)))
+            .overlay(Capsule().stroke(.white, lineWidth: 1.5))
+            .shadow(color: Color(hex: "#F39A1E").opacity(0.3), radius: 4, y: 2)
+        }
+        .buttonStyle(PressableStyle())
+        .accessibilityLabel("Stickers Pro")
+        .accessibilityHint("Shows Stickers Pro")
+    }
+}

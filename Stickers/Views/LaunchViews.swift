@@ -114,6 +114,7 @@ struct StickerIntroView: View {
     }
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @EnvironmentObject private var pro: ProStore
     @State private var shownCount = 0
     @State private var showingNext = false
     @State private var floating = false
@@ -123,6 +124,18 @@ struct StickerIntroView: View {
 
     var body: some View {
         VStack(spacing: 0) {
+            // Stickers Pro lives here, top right, out of the way of the stickers. The row keeps
+            // its height after Pro is bought so nothing below jumps.
+            HStack {
+                Spacer()
+                if !pro.hasPro {
+                    ProCrownButton { pro.showingPaywall = true }
+                }
+            }
+            .frame(height: 30)
+            .padding(.horizontal, 20)
+            .padding(.top, 6)
+
             VStack(spacing: 8) {
                 Text("Find \(stickerCount) Stickers\nfor Every Mood")
                     .font(Theme.rounded(.largeTitle))
@@ -133,7 +146,7 @@ struct StickerIntroView: View {
                     .font(Theme.rounded(.subheadline, .medium))
                     .foregroundStyle(Theme.secondaryInk)
             }
-            .padding(.top, 28)
+            .padding(.top, 4)
             .padding(.horizontal, 24)
 
             collage

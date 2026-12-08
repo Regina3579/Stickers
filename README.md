@@ -58,7 +58,8 @@ All artwork is your own. 162 stickers are free and 251 need **Stickers Pro**.
 
 | Action | What happens |
 |---|---|
-| Open the app | A splash with the girl and her puppy and a loading bar (2.5 seconds), then a sticker intro: 10 stickers from the main categories pop in one by one. **Next** opens the home screen. |
+| Open the app | A splash with the girl and her puppy and a loading bar (2.5 seconds), then a sticker intro: 10 stickers from the main categories pop in one by one. **Next** opens the home screen. The gold **👑 Pro** button at the top right of the intro opens Stickers Pro. |
+| **‹** back button (top left of the home screen) | Goes back to the intro page. |
 | Tap a category | Opens all stickers in that category. |
 | Tap a sticker | Copies it as a transparent PNG. Paste it in any chat. |
 | Touch, hold and drag a sticker | Drops it into another app. On iPhone, keep holding and switch apps with your other hand. On iPad, use Split View. |
@@ -81,7 +82,8 @@ then tap a sticker to send it, or drag it onto any message bubble (peel and stic
 - Without Pro, "Add to WhatsApp" sends only the free stickers, and the iMessage app shows
   only the free stickers, with a "more stickers with Pro" button that opens the app.
   After buying Pro, tap "Add to WhatsApp" again to update the pack in WhatsApp.
-- **Restore Purchases** is on the Pro screen.
+- **Restore Purchases** is on the Pro screen. The Pro screen opens from the **👑 Pro** button
+  on the intro page, or by tapping any locked sticker.
 - To change which stickers are free, edit the `"free"` list of a category in
   `Tools/generate_assets.py` (`"free": "all"` makes every sticker free).
 
@@ -103,7 +105,7 @@ then tap a sticker to send it, or drag it onto any message bubble (peel and stic
 Stickers.xcodeproj
 Stickers/                     Main app (SwiftUI)
   App/          StickersApp.swift, Theme.swift
-  Views/        LaunchViews (splash, sticker intro), HomeView (landing page), CategoryCard, PackDetailView,
+  Views/        LaunchViews (splash, sticker intro), HomeView (home screen), CategoryCard, PackDetailView,
                 StickerGrid (tile, preview, lock), IMessageHelpSheet, ProPaywallView
   Services/     StickerSharing (copy, drag, share), WhatsAppStickerService,
                 StickerImageLoader (downsampled, cached images), ToastCenter,

@@ -1,8 +1,10 @@
 import SwiftUI
 
-/// Landing page: hero banner, search and one card per sticker category.
+/// Home screen: hero banner, search and one card per sticker category.
 struct HomeView: View {
-    @EnvironmentObject private var pro: ProStore
+    /// Goes back to the sticker intro page (where Stickers Pro lives).
+    let onBack: () -> Void
+
     @State private var query = ""
     @FocusState private var isSearching: Bool
 
@@ -10,38 +12,64 @@ struct HomeView: View {
     private var trimmedQuery: String { query.trimmingCharacters(in: .whitespacesAndNewlines) }
 
     var body: some View {
-        ScrollView {
-            VStack(spacing: 16) {
-                HeroHeader()
+        GeometryReader { geo in
+            ScrollView {
+                VStack(spacing: 16) {
+                    HeroHeader()
+                        // The back button rides on the hero and scrolls away with it, so it never
+                        // covers a category card. It sits just below the status bar.
+                        .overlay(alignment: .topLeading) {
+                            BackButton(action: onBack)
+                                .padding(.leading, 16)
+                                .padding(.top, geo.safeAreaInsets.top + 6)
+                        }
 
-                VStack(alignment: .trailing, spacing: 8) {
-                    if !pro.hasPro {
-                        ProCrownButton { pro.showingPaywall = true }
-                    }
+                    // Tucked a little into the hero's soft faded edge, so more stickers show below.
                     SearchField(text: $query, isFocused: $isSearching)
-                }
-                .padding(.horizontal, 16)
-                .padding(.bottom, 4)
+                        .padding(.horizontal, 16)
+                        .padding(.top, -10)
+                        .padding(.bottom, 4)
 
-                if trimmedQuery.isEmpty {
-                    ForEach(catalog.packs) { pack in
-                        CategoryCard(pack: pack)
+                    if trimmedQuery.isEmpty {
+                        ForEach(catalog.packs) { pack in
+                            CategoryCard(pack: pack)
+                        }
+                    } else {
+                        SearchResultsView(query: trimmedQuery)
                     }
-                } else {
-                    SearchResultsView(query: trimmedQuery)
-                }
 
-                Image("CloudsFooter")
-                    .resizable()
-                    .scaledToFit()
-                    .accessibilityHidden(true)
+                    Image("CloudsFooter")
+                        .resizable()
+                        .scaledToFit()
+                        .accessibilityHidden(true)
+                }
             }
+            .scrollDismissesKeyboard(.interactively)
+            // The hero picture starts at the very top, behind the status bar.
+            .ignoresSafeArea(.container, edges: .top)
         }
-        .scrollDismissesKeyboard(.interactively)
-        // The hero picture starts at the very top, behind the status bar.
-        .ignoresSafeArea(.container, edges: .top)
         .background(Theme.background.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
+    }
+}
+
+/// Round white "back" button at the top left of the home screen. Returns to the intro page.
+private struct BackButton: View {
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            Image(systemName: "chevron.left")
+                .font(.system(size: 17, weight: .bold))
+                .foregroundStyle(Theme.accent)
+                .frame(width: 40, height: 40)
+                .background(Circle().fill(.white.opacity(0.9)))
+                .overlay(Circle().stroke(.white, lineWidth: 1.5))
+                .shadow(color: Color(hex: "#B38CF0").opacity(0.3), radius: 6, y: 3)
+        }
+        .buttonStyle(PressableStyle())
+        .accessibilityLabel("Back")
+        .accessibilityHint("Goes back to the start page")
     }
 }
 
@@ -56,32 +84,6 @@ private struct HeroHeader: View {
                                        .init(color: .black.opacity(0), location: 1)],
                                startPoint: .top, endPoint: .bottom))
             .accessibilityLabel("Stickers. Express more with cute stickers.")
-    }
-}
-
-/// Small gold crown above the search bar that opens Stickers Pro. Hidden once Pro is bought.
-private struct ProCrownButton: View {
-    let action: () -> Void
-
-    var body: some View {
-        Button(action: action) {
-            HStack(spacing: 4) {
-                Image(systemName: "crown.fill")
-                    .font(.system(size: 12, weight: .bold))
-                Text("Pro")
-                    .font(Theme.rounded(.caption, .heavy))
-            }
-            .foregroundStyle(.white)
-            .padding(.horizontal, 10)
-            .padding(.vertical, 5)
-            .background(Capsule().fill(LinearGradient(colors: [Color(hex: "#FFC94D"), Color(hex: "#F39A1E")],
-                                                     startPoint: .top, endPoint: .bottom)))
-            .overlay(Capsule().stroke(.white, lineWidth: 1.5))
-            .shadow(color: Color(hex: "#F39A1E").opacity(0.3), radius: 4, y: 2)
-        }
-        .buttonStyle(PressableStyle())
-        .accessibilityLabel("Stickers Pro")
-        .accessibilityHint("Shows Stickers Pro")
     }
 }
 

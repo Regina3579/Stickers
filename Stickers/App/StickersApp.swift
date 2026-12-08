@@ -6,6 +6,7 @@ struct StickersApp: App {
     @StateObject private var toast = ToastCenter()
     @StateObject private var pro = ProStore()
     /// Every launch starts with the splash, then the sticker intro, then the home screen.
+    /// The home screen's back button returns to the intro.
     @State private var stage: LaunchStage = .splash
 
     var body: some Scene {
@@ -20,7 +21,8 @@ struct StickersApp: App {
                         .transition(.opacity)
                 case .home:
                     NavigationStack {
-                        HomeView()
+                        // Back returns to the intro page, where Stickers Pro is.
+                        HomeView { show(.intro) }
                             .navigationDestination(for: StickerPack.self) { pack in
                                 PackDetailView(pack: pack)
                             }
