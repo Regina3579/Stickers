@@ -9,6 +9,7 @@ and other chat apps. The project also includes an iMessage sticker app and an
 |---|---|---|
 | Love | 20 | **Free** (all) |
 | Lovers | 25 | **Free** (all) |
+| Little Miss | 30 | **Free** (all) |
 | Pip & Poppy | 27 | **Free** (all) |
 | Poppy | 19 | 6 free + 13 Pro |
 | Pip | 19 | 6 free + 13 Pro |
@@ -24,9 +25,8 @@ and other chat apps. The project also includes an iMessage sticker app and an
 | Encouragement | 24 | 6 free + 18 Pro |
 | Inspire | 24 | 6 free + 18 Pro |
 | Self-Love & Self-Care | 28 | 6 free + 22 Pro |
-| Little Miss | 30 | 6 free + 24 Pro |
 
-All artwork is your own. 162 stickers are free and 251 need **Stickers Pro**.
+All artwork is your own. 186 stickers are free and 227 need **Stickers Pro**.
 
 ---
 
@@ -74,7 +74,7 @@ then tap a sticker to send it, or drag it onto any message bubble (peel and stic
 
 ## 3. Free and Pro
 
-- **Love, Lovers and Pip & Poppy** are completely free.
+- **Love, Lovers, Little Miss and Pip & Poppy** are completely free.
 - **Every other category** opens with **6 free stickers** (the best ones for that category).
   The rest are shown with a lock 🔒 and need **Stickers Pro**.
 - **Stickers Pro** is a one-time In-App Purchase (non-consumable) that unlocks every

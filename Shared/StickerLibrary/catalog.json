@@ -1084,6 +1084,772 @@
       ]
     },
     {
+      "id": "littlemiss",
+      "title": "Little Miss",
+      "subtitle": "Sweet everyday chats",
+      "banner": "Banner-littlemiss",
+      "colors": {
+        "tint": "#D0459B",
+        "top": "#FFE0F0",
+        "bottom": "#FFF5FA"
+      },
+      "wideStickers": false,
+      "stickers": [
+        {
+          "id": "littlemiss-hello",
+          "name": "Hello",
+          "emojis": [
+            "👋",
+            "😉"
+          ],
+          "keywords": [
+            "hello",
+            "hi",
+            "hey",
+            "wave",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Hello\" in English",
+          "artBox": [
+            0.0312,
+            0.0,
+            0.9395,
+            1.0
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-1.png)"
+        },
+        {
+          "id": "littlemiss-good-morning",
+          "name": "Good Morning",
+          "emojis": [
+            "☀️",
+            "😊"
+          ],
+          "keywords": [
+            "good",
+            "morning",
+            "gm",
+            "sunshine",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Good Morning\" in English",
+          "artBox": [
+            0.0547,
+            0.0,
+            0.8867,
+            1.0
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-2.png)"
+        },
+        {
+          "id": "littlemiss-good-night",
+          "name": "Good Night",
+          "emojis": [
+            "🌙",
+            "😴"
+          ],
+          "keywords": [
+            "good",
+            "night",
+            "sleep",
+            "gn",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Good Night\" in English",
+          "artBox": [
+            0.0,
+            0.0176,
+            1.0,
+            0.9609
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-1.png)"
+        },
+        {
+          "id": "littlemiss-thank-you",
+          "name": "Thank You",
+          "emojis": [
+            "🙏",
+            "💖"
+          ],
+          "keywords": [
+            "thank",
+            "you",
+            "thanks",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Thank You\" in English",
+          "artBox": [
+            0.0117,
+            0.0,
+            0.9785,
+            1.0
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-1.png)"
+        },
+        {
+          "id": "littlemiss-love-you",
+          "name": "Love You",
+          "emojis": [
+            "❤️",
+            "😊"
+          ],
+          "keywords": [
+            "love",
+            "you",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Love You\" in English",
+          "artBox": [
+            0.002,
+            0.002,
+            0.9941,
+            0.9961
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-3.png)"
+        },
+        {
+          "id": "littlemiss-sending-hugs",
+          "name": "Sending Hugs",
+          "emojis": [
+            "🤗",
+            "😘"
+          ],
+          "keywords": [
+            "sending",
+            "hugs",
+            "kiss",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Sending Hugs\" in English",
+          "artBox": [
+            0.0059,
+            0.0,
+            0.9844,
+            1.0
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-1.png)"
+        },
+        {
+          "id": "littlemiss-how-are-you",
+          "name": "How Are You",
+          "emojis": [
+            "🤔",
+            "💕"
+          ],
+          "keywords": [
+            "how",
+            "are",
+            "you",
+            "hru",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"How Are You\" in English",
+          "artBox": [
+            0.0,
+            0.0352,
+            1.0,
+            0.9258
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-1.png)"
+        },
+        {
+          "id": "littlemiss-congratulations",
+          "name": "Congratulations",
+          "emojis": [
+            "🎉",
+            "👑"
+          ],
+          "keywords": [
+            "congratulations",
+            "congrats",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Congratulations\" in English",
+          "artBox": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-1.png)"
+        },
+        {
+          "id": "littlemiss-please",
+          "name": "Please",
+          "emojis": [
+            "🙏",
+            "🥺"
+          ],
+          "keywords": [
+            "please",
+            "pray",
+            "request",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Please\" in English",
+          "artBox": [
+            0.0742,
+            0.0,
+            0.8477,
+            1.0
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-2.png)"
+        },
+        {
+          "id": "littlemiss-sorry",
+          "name": "Sorry",
+          "emojis": [
+            "😔",
+            "🌧️"
+          ],
+          "keywords": [
+            "sorry",
+            "apology",
+            "sad",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Sorry\" in English",
+          "artBox": [
+            0.0469,
+            0.0,
+            0.9062,
+            1.0
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-2.png)"
+        },
+        {
+          "id": "littlemiss-take-care",
+          "name": "Take Care",
+          "emojis": [
+            "💗",
+            "🤗"
+          ],
+          "keywords": [
+            "take",
+            "care",
+            "love",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Take Care\" in English",
+          "artBox": [
+            0.082,
+            0.002,
+            0.8359,
+            0.998
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-2.png)"
+        },
+        {
+          "id": "littlemiss-see-you",
+          "name": "See You",
+          "emojis": [
+            "👋",
+            "🌈"
+          ],
+          "keywords": [
+            "see",
+            "you",
+            "bye",
+            "rainbow",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"See You\" in English",
+          "artBox": [
+            0.0488,
+            0.002,
+            0.9004,
+            0.998
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-2.png)"
+        },
+        {
+          "id": "littlemiss-miss-you",
+          "name": "Miss You",
+          "emojis": [
+            "🥺",
+            "💕"
+          ],
+          "keywords": [
+            "miss",
+            "you",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Miss You\" in English",
+          "artBox": [
+            0.0488,
+            0.002,
+            0.9043,
+            0.998
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-2.png)"
+        },
+        {
+          "id": "littlemiss-bye",
+          "name": "Bye",
+          "emojis": [
+            "👋",
+            "😉"
+          ],
+          "keywords": [
+            "bye",
+            "goodbye",
+            "wave",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Bye\" in English",
+          "artBox": [
+            0.0234,
+            0.0,
+            0.9473,
+            0.998
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-3.png)"
+        },
+        {
+          "id": "littlemiss-welcome",
+          "name": "Welcome",
+          "emojis": [
+            "🤗",
+            "🎀"
+          ],
+          "keywords": [
+            "welcome",
+            "hello",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Welcome\" in English",
+          "artBox": [
+            0.002,
+            0.0137,
+            0.9961,
+            0.9668
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-3.png)"
+        },
+        {
+          "id": "littlemiss-no-problem",
+          "name": "No Problem",
+          "emojis": [
+            "👌",
+            "😉"
+          ],
+          "keywords": [
+            "no",
+            "problem",
+            "ok",
+            "okay",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"No Problem\" in English",
+          "artBox": [
+            0.0059,
+            0.0,
+            0.9902,
+            0.998
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-3.png)"
+        },
+        {
+          "id": "littlemiss-its-okay",
+          "name": "It's Okay",
+          "emojis": [
+            "🫶",
+            "😊"
+          ],
+          "keywords": [
+            "its",
+            "okay",
+            "fine",
+            "heart",
+            "hands",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"It's Okay\" in English",
+          "artBox": [
+            0.0254,
+            0.002,
+            0.9473,
+            0.9961
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-3.png)"
+        },
+        {
+          "id": "littlemiss-hugs",
+          "name": "Hugs",
+          "emojis": [
+            "🤗",
+            "💗"
+          ],
+          "keywords": [
+            "hugs",
+            "hug",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Hugs\" in English",
+          "artBox": [
+            0.0117,
+            0.002,
+            0.9746,
+            0.998
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-3.png)"
+        },
+        {
+          "id": "littlemiss-call-me",
+          "name": "Call Me",
+          "emojis": [
+            "📞",
+            "😊"
+          ],
+          "keywords": [
+            "call",
+            "me",
+            "phone",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Call Me\" in English",
+          "artBox": [
+            0.0059,
+            0.0,
+            0.9863,
+            0.998
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-4.png)"
+        },
+        {
+          "id": "littlemiss-text-me",
+          "name": "Text Me",
+          "emojis": [
+            "💬",
+            "📱"
+          ],
+          "keywords": [
+            "text",
+            "me",
+            "message",
+            "phone",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Text Me\" in English",
+          "artBox": [
+            0.0098,
+            0.0,
+            0.9805,
+            1.0
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-4.png)"
+        },
+        {
+          "id": "littlemiss-wait",
+          "name": "Wait",
+          "emojis": [
+            "✋",
+            "⌚"
+          ],
+          "keywords": [
+            "wait",
+            "hold",
+            "on",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Wait\" in English",
+          "artBox": [
+            0.002,
+            0.0137,
+            0.9961,
+            0.9688
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-4.png)"
+        },
+        {
+          "id": "littlemiss-done",
+          "name": "Done",
+          "emojis": [
+            "✅",
+            "💪"
+          ],
+          "keywords": [
+            "done",
+            "finished",
+            "complete",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Done\" in English",
+          "artBox": [
+            0.0254,
+            0.0,
+            0.9492,
+            0.998
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-4.png)"
+        },
+        {
+          "id": "littlemiss-yes",
+          "name": "Yes",
+          "emojis": [
+            "👍",
+            "✅"
+          ],
+          "keywords": [
+            "yes",
+            "ok",
+            "agree",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Yes\" in English",
+          "artBox": [
+            0.0254,
+            0.0,
+            0.9492,
+            1.0
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-4.png)"
+        },
+        {
+          "id": "littlemiss-no",
+          "name": "No",
+          "emojis": [
+            "❌",
+            "✋"
+          ],
+          "keywords": [
+            "no",
+            "nope",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"No\" in English",
+          "artBox": [
+            0.0098,
+            0.0,
+            0.9805,
+            0.998
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-4.png)"
+        },
+        {
+          "id": "littlemiss-maybe",
+          "name": "Maybe",
+          "emojis": [
+            "🤔"
+          ],
+          "keywords": [
+            "maybe",
+            "hmm",
+            "thinking",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Maybe\" in English",
+          "artBox": [
+            0.0547,
+            0.0,
+            0.8906,
+            0.998
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-5.png)"
+        },
+        {
+          "id": "littlemiss-god-bless-you",
+          "name": "God Bless You",
+          "emojis": [
+            "🙏",
+            "🌸"
+          ],
+          "keywords": [
+            "god",
+            "bless",
+            "you",
+            "blessing",
+            "pray",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"God Bless You\" in English",
+          "artBox": [
+            0.0352,
+            0.0,
+            0.9297,
+            0.998
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-5.png)"
+        },
+        {
+          "id": "littlemiss-lets-go",
+          "name": "Let's Go",
+          "emojis": [
+            "💪",
+            "🎒"
+          ],
+          "keywords": [
+            "lets",
+            "go",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Let's Go\" in English",
+          "artBox": [
+            0.0352,
+            0.0,
+            0.9277,
+            0.998
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-5.png)"
+        },
+        {
+          "id": "littlemiss-talk-later",
+          "name": "Talk Later",
+          "emojis": [
+            "⏰",
+            "👋"
+          ],
+          "keywords": [
+            "talk",
+            "later",
+            "ttyl",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Talk Later\" in English",
+          "artBox": [
+            0.0469,
+            0.002,
+            0.9043,
+            0.9961
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-5.png)"
+        },
+        {
+          "id": "littlemiss-dont-worry",
+          "name": "Don't Worry",
+          "emojis": [
+            "💗",
+            "😊"
+          ],
+          "keywords": [
+            "dont",
+            "worry",
+            "relax",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Don't Worry\" in English",
+          "artBox": [
+            0.0605,
+            0.002,
+            0.877,
+            0.9961
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-5.png)"
+        },
+        {
+          "id": "littlemiss-bored",
+          "name": "Bored",
+          "emojis": [
+            "😒",
+            "💭"
+          ],
+          "keywords": [
+            "bored",
+            "boring",
+            "little",
+            "miss",
+            "girl"
+          ],
+          "accessibilityText": "Sticker with text that reads \"Bored\" in English",
+          "artBox": [
+            0.041,
+            0.002,
+            0.916,
+            0.9961
+          ],
+          "free": true,
+          "source": "Owner artwork (LittleMiss/sheet-5.png)"
+        }
+      ]
+    },
+    {
       "id": "pippoppy",
       "title": "Pip & Poppy",
       "subtitle": "Two little penguins in love",
@@ -9154,772 +9920,6 @@
           ],
           "free": false,
           "source": "Owner artwork (SelfCare/sheet-3.png)"
-        }
-      ]
-    },
-    {
-      "id": "littlemiss",
-      "title": "Little Miss",
-      "subtitle": "Sweet everyday chats",
-      "banner": "Banner-littlemiss",
-      "colors": {
-        "tint": "#D0459B",
-        "top": "#FFE0F0",
-        "bottom": "#FFF5FA"
-      },
-      "wideStickers": false,
-      "stickers": [
-        {
-          "id": "littlemiss-hello",
-          "name": "Hello",
-          "emojis": [
-            "👋",
-            "😉"
-          ],
-          "keywords": [
-            "hello",
-            "hi",
-            "hey",
-            "wave",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Hello\" in English",
-          "artBox": [
-            0.0312,
-            0.0,
-            0.9395,
-            1.0
-          ],
-          "free": true,
-          "source": "Owner artwork (LittleMiss/sheet-1.png)"
-        },
-        {
-          "id": "littlemiss-good-morning",
-          "name": "Good Morning",
-          "emojis": [
-            "☀️",
-            "😊"
-          ],
-          "keywords": [
-            "good",
-            "morning",
-            "gm",
-            "sunshine",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Good Morning\" in English",
-          "artBox": [
-            0.0547,
-            0.0,
-            0.8867,
-            1.0
-          ],
-          "free": true,
-          "source": "Owner artwork (LittleMiss/sheet-2.png)"
-        },
-        {
-          "id": "littlemiss-good-night",
-          "name": "Good Night",
-          "emojis": [
-            "🌙",
-            "😴"
-          ],
-          "keywords": [
-            "good",
-            "night",
-            "sleep",
-            "gn",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Good Night\" in English",
-          "artBox": [
-            0.0,
-            0.0176,
-            1.0,
-            0.9609
-          ],
-          "free": true,
-          "source": "Owner artwork (LittleMiss/sheet-1.png)"
-        },
-        {
-          "id": "littlemiss-thank-you",
-          "name": "Thank You",
-          "emojis": [
-            "🙏",
-            "💖"
-          ],
-          "keywords": [
-            "thank",
-            "you",
-            "thanks",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Thank You\" in English",
-          "artBox": [
-            0.0117,
-            0.0,
-            0.9785,
-            1.0
-          ],
-          "free": true,
-          "source": "Owner artwork (LittleMiss/sheet-1.png)"
-        },
-        {
-          "id": "littlemiss-love-you",
-          "name": "Love You",
-          "emojis": [
-            "❤️",
-            "😊"
-          ],
-          "keywords": [
-            "love",
-            "you",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Love You\" in English",
-          "artBox": [
-            0.002,
-            0.002,
-            0.9941,
-            0.9961
-          ],
-          "free": true,
-          "source": "Owner artwork (LittleMiss/sheet-3.png)"
-        },
-        {
-          "id": "littlemiss-sending-hugs",
-          "name": "Sending Hugs",
-          "emojis": [
-            "🤗",
-            "😘"
-          ],
-          "keywords": [
-            "sending",
-            "hugs",
-            "kiss",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Sending Hugs\" in English",
-          "artBox": [
-            0.0059,
-            0.0,
-            0.9844,
-            1.0
-          ],
-          "free": true,
-          "source": "Owner artwork (LittleMiss/sheet-1.png)"
-        },
-        {
-          "id": "littlemiss-how-are-you",
-          "name": "How Are You",
-          "emojis": [
-            "🤔",
-            "💕"
-          ],
-          "keywords": [
-            "how",
-            "are",
-            "you",
-            "hru",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"How Are You\" in English",
-          "artBox": [
-            0.0,
-            0.0352,
-            1.0,
-            0.9258
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-1.png)"
-        },
-        {
-          "id": "littlemiss-congratulations",
-          "name": "Congratulations",
-          "emojis": [
-            "🎉",
-            "👑"
-          ],
-          "keywords": [
-            "congratulations",
-            "congrats",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Congratulations\" in English",
-          "artBox": [
-            0.0,
-            0.0,
-            1.0,
-            1.0
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-1.png)"
-        },
-        {
-          "id": "littlemiss-please",
-          "name": "Please",
-          "emojis": [
-            "🙏",
-            "🥺"
-          ],
-          "keywords": [
-            "please",
-            "pray",
-            "request",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Please\" in English",
-          "artBox": [
-            0.0742,
-            0.0,
-            0.8477,
-            1.0
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-2.png)"
-        },
-        {
-          "id": "littlemiss-sorry",
-          "name": "Sorry",
-          "emojis": [
-            "😔",
-            "🌧️"
-          ],
-          "keywords": [
-            "sorry",
-            "apology",
-            "sad",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Sorry\" in English",
-          "artBox": [
-            0.0469,
-            0.0,
-            0.9062,
-            1.0
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-2.png)"
-        },
-        {
-          "id": "littlemiss-take-care",
-          "name": "Take Care",
-          "emojis": [
-            "💗",
-            "🤗"
-          ],
-          "keywords": [
-            "take",
-            "care",
-            "love",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Take Care\" in English",
-          "artBox": [
-            0.082,
-            0.002,
-            0.8359,
-            0.998
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-2.png)"
-        },
-        {
-          "id": "littlemiss-see-you",
-          "name": "See You",
-          "emojis": [
-            "👋",
-            "🌈"
-          ],
-          "keywords": [
-            "see",
-            "you",
-            "bye",
-            "rainbow",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"See You\" in English",
-          "artBox": [
-            0.0488,
-            0.002,
-            0.9004,
-            0.998
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-2.png)"
-        },
-        {
-          "id": "littlemiss-miss-you",
-          "name": "Miss You",
-          "emojis": [
-            "🥺",
-            "💕"
-          ],
-          "keywords": [
-            "miss",
-            "you",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Miss You\" in English",
-          "artBox": [
-            0.0488,
-            0.002,
-            0.9043,
-            0.998
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-2.png)"
-        },
-        {
-          "id": "littlemiss-bye",
-          "name": "Bye",
-          "emojis": [
-            "👋",
-            "😉"
-          ],
-          "keywords": [
-            "bye",
-            "goodbye",
-            "wave",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Bye\" in English",
-          "artBox": [
-            0.0234,
-            0.0,
-            0.9473,
-            0.998
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-3.png)"
-        },
-        {
-          "id": "littlemiss-welcome",
-          "name": "Welcome",
-          "emojis": [
-            "🤗",
-            "🎀"
-          ],
-          "keywords": [
-            "welcome",
-            "hello",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Welcome\" in English",
-          "artBox": [
-            0.002,
-            0.0137,
-            0.9961,
-            0.9668
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-3.png)"
-        },
-        {
-          "id": "littlemiss-no-problem",
-          "name": "No Problem",
-          "emojis": [
-            "👌",
-            "😉"
-          ],
-          "keywords": [
-            "no",
-            "problem",
-            "ok",
-            "okay",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"No Problem\" in English",
-          "artBox": [
-            0.0059,
-            0.0,
-            0.9902,
-            0.998
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-3.png)"
-        },
-        {
-          "id": "littlemiss-its-okay",
-          "name": "It's Okay",
-          "emojis": [
-            "🫶",
-            "😊"
-          ],
-          "keywords": [
-            "its",
-            "okay",
-            "fine",
-            "heart",
-            "hands",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"It's Okay\" in English",
-          "artBox": [
-            0.0254,
-            0.002,
-            0.9473,
-            0.9961
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-3.png)"
-        },
-        {
-          "id": "littlemiss-hugs",
-          "name": "Hugs",
-          "emojis": [
-            "🤗",
-            "💗"
-          ],
-          "keywords": [
-            "hugs",
-            "hug",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Hugs\" in English",
-          "artBox": [
-            0.0117,
-            0.002,
-            0.9746,
-            0.998
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-3.png)"
-        },
-        {
-          "id": "littlemiss-call-me",
-          "name": "Call Me",
-          "emojis": [
-            "📞",
-            "😊"
-          ],
-          "keywords": [
-            "call",
-            "me",
-            "phone",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Call Me\" in English",
-          "artBox": [
-            0.0059,
-            0.0,
-            0.9863,
-            0.998
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-4.png)"
-        },
-        {
-          "id": "littlemiss-text-me",
-          "name": "Text Me",
-          "emojis": [
-            "💬",
-            "📱"
-          ],
-          "keywords": [
-            "text",
-            "me",
-            "message",
-            "phone",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Text Me\" in English",
-          "artBox": [
-            0.0098,
-            0.0,
-            0.9805,
-            1.0
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-4.png)"
-        },
-        {
-          "id": "littlemiss-wait",
-          "name": "Wait",
-          "emojis": [
-            "✋",
-            "⌚"
-          ],
-          "keywords": [
-            "wait",
-            "hold",
-            "on",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Wait\" in English",
-          "artBox": [
-            0.002,
-            0.0137,
-            0.9961,
-            0.9688
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-4.png)"
-        },
-        {
-          "id": "littlemiss-done",
-          "name": "Done",
-          "emojis": [
-            "✅",
-            "💪"
-          ],
-          "keywords": [
-            "done",
-            "finished",
-            "complete",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Done\" in English",
-          "artBox": [
-            0.0254,
-            0.0,
-            0.9492,
-            0.998
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-4.png)"
-        },
-        {
-          "id": "littlemiss-yes",
-          "name": "Yes",
-          "emojis": [
-            "👍",
-            "✅"
-          ],
-          "keywords": [
-            "yes",
-            "ok",
-            "agree",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Yes\" in English",
-          "artBox": [
-            0.0254,
-            0.0,
-            0.9492,
-            1.0
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-4.png)"
-        },
-        {
-          "id": "littlemiss-no",
-          "name": "No",
-          "emojis": [
-            "❌",
-            "✋"
-          ],
-          "keywords": [
-            "no",
-            "nope",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"No\" in English",
-          "artBox": [
-            0.0098,
-            0.0,
-            0.9805,
-            0.998
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-4.png)"
-        },
-        {
-          "id": "littlemiss-maybe",
-          "name": "Maybe",
-          "emojis": [
-            "🤔"
-          ],
-          "keywords": [
-            "maybe",
-            "hmm",
-            "thinking",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Maybe\" in English",
-          "artBox": [
-            0.0547,
-            0.0,
-            0.8906,
-            0.998
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-5.png)"
-        },
-        {
-          "id": "littlemiss-god-bless-you",
-          "name": "God Bless You",
-          "emojis": [
-            "🙏",
-            "🌸"
-          ],
-          "keywords": [
-            "god",
-            "bless",
-            "you",
-            "blessing",
-            "pray",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"God Bless You\" in English",
-          "artBox": [
-            0.0352,
-            0.0,
-            0.9297,
-            0.998
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-5.png)"
-        },
-        {
-          "id": "littlemiss-lets-go",
-          "name": "Let's Go",
-          "emojis": [
-            "💪",
-            "🎒"
-          ],
-          "keywords": [
-            "lets",
-            "go",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Let's Go\" in English",
-          "artBox": [
-            0.0352,
-            0.0,
-            0.9277,
-            0.998
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-5.png)"
-        },
-        {
-          "id": "littlemiss-talk-later",
-          "name": "Talk Later",
-          "emojis": [
-            "⏰",
-            "👋"
-          ],
-          "keywords": [
-            "talk",
-            "later",
-            "ttyl",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Talk Later\" in English",
-          "artBox": [
-            0.0469,
-            0.002,
-            0.9043,
-            0.9961
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-5.png)"
-        },
-        {
-          "id": "littlemiss-dont-worry",
-          "name": "Don't Worry",
-          "emojis": [
-            "💗",
-            "😊"
-          ],
-          "keywords": [
-            "dont",
-            "worry",
-            "relax",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Don't Worry\" in English",
-          "artBox": [
-            0.0605,
-            0.002,
-            0.877,
-            0.9961
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-5.png)"
-        },
-        {
-          "id": "littlemiss-bored",
-          "name": "Bored",
-          "emojis": [
-            "😒",
-            "💭"
-          ],
-          "keywords": [
-            "bored",
-            "boring",
-            "little",
-            "miss",
-            "girl"
-          ],
-          "accessibilityText": "Sticker with text that reads \"Bored\" in English",
-          "artBox": [
-            0.041,
-            0.002,
-            0.916,
-            0.9961
-          ],
-          "free": false,
-          "source": "Owner artwork (LittleMiss/sheet-5.png)"
         }
       ]
     }

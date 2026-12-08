@@ -55,7 +55,7 @@ struct StickerPack: Decodable, Identifiable, Hashable, Sendable {
     let wideStickers: Bool
     let stickers: [Sticker]
 
-    /// Love, Lovers and Pip & Poppy are free. Other categories have 6 free stickers, then Pro ones.
+    /// Love, Lovers, Little Miss and Pip & Poppy are free. Other categories have 6 free stickers, then Pro ones.
     var isAllFree: Bool { stickers.allSatisfy(\.isFree) }
     var freeStickers: [Sticker] { stickers.filter(\.isFree) }
     var proStickers: [Sticker] { stickers.filter { !$0.isFree } }
