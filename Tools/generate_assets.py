@@ -977,15 +977,73 @@ PACKS = [
         ],
     },
     {
-        # New category: it appears in the app once it has 3 stickers (WhatsApp's minimum).
-        # When it has more than 6, pick its 6 free stickers here (now all are free).
-        "id": "littlemiss", "title": "Little Miss", "subtitle": "Sweet, sassy and cute",
+        "id": "littlemiss", "title": "Little Miss", "subtitle": "Sweet everyday chats",
         "tint": "#D0459B", "top": "#FFE0F0", "bottom": "#FFF5FA", "ink": ["#F06AAE", "#A8327D"],
-        "tray": "Ribbon", "banner_sticker": 0,
-        "free": "all",
+        "tray": "Ribbon",
+        # The card picture is the owner's "Little Miss" design, which is not a sticker itself.
+        "banner_file": "LittleMiss/icon.png",
+        "free": ["Hello", "Good Morning", "Good Night", "Thank You", "Love You", "Sending Hugs"],
         "stickers": [
-            png("LittleMiss/01-little-miss.png", "😉 🎀", "Little Miss", "little miss girl cute wink bow",
-                label="Little Miss"),
+            png("LittleMiss/sheet-1.png", "👋 😉", "Hello", "hello hi hey wave little miss girl", count=6, index=0,
+                label="Hello"),
+            png("LittleMiss/sheet-1.png", "🤔 💕", "How Are You", "how are you hru little miss girl", count=6, index=1,
+                label="How Are You"),
+            png("LittleMiss/sheet-1.png", "🙏 💖", "Thank You", "thank you thanks little miss girl", count=6, index=2,
+                label="Thank You"),
+            png("LittleMiss/sheet-1.png", "🤗 😘", "Sending Hugs", "sending hugs kiss little miss girl", count=6, index=3,
+                label="Sending Hugs"),
+            png("LittleMiss/sheet-1.png", "🎉 👑", "Congratulations", "congratulations congrats little miss girl", count=6, index=4,
+                label="Congratulations"),
+            png("LittleMiss/sheet-1.png", "🌙 😴", "Good Night", "good night sleep gn little miss girl", count=6, index=5,
+                label="Good Night"),
+            png("LittleMiss/sheet-2.png", "☀️ 😊", "Good Morning", "good morning gm sunshine little miss girl", count=6, index=0,
+                label="Good Morning"),
+            png("LittleMiss/sheet-2.png", "🙏 🥺", "Please", "please pray request little miss girl", count=6, index=1,
+                label="Please"),
+            png("LittleMiss/sheet-2.png", "😔 🌧️", "Sorry", "sorry apology sad little miss girl", count=6, index=2,
+                label="Sorry"),
+            png("LittleMiss/sheet-2.png", "💗 🤗", "Take Care", "take care love little miss girl", count=6, index=3,
+                label="Take Care"),
+            png("LittleMiss/sheet-2.png", "👋 🌈", "See You", "see you bye rainbow little miss girl", count=6, index=4,
+                label="See You"),
+            png("LittleMiss/sheet-2.png", "🥺 💕", "Miss You", "miss you little miss girl", count=6, index=5,
+                label="Miss You"),
+            png("LittleMiss/sheet-3.png", "👋 😉", "Bye", "bye goodbye wave little miss girl", count=6, index=0,
+                label="Bye"),
+            png("LittleMiss/sheet-3.png", "🤗 🎀", "Welcome", "welcome hello little miss girl", count=6, index=1,
+                label="Welcome"),
+            png("LittleMiss/sheet-3.png", "👌 😉", "No Problem", "no problem ok okay little miss girl", count=6, index=2,
+                label="No Problem"),
+            png("LittleMiss/sheet-3.png", "🫶 😊", "It's Okay", "its okay fine heart hands little miss girl", count=6, index=3,
+                label="It's Okay"),
+            png("LittleMiss/sheet-3.png", "❤️ 😊", "Love You", "love you little miss girl", count=6, index=4,
+                label="Love You"),
+            png("LittleMiss/sheet-3.png", "🤗 💗", "Hugs", "hugs hug little miss girl", count=6, index=5,
+                label="Hugs"),
+            png("LittleMiss/sheet-4.png", "📞 😊", "Call Me", "call me phone little miss girl", count=6, index=0,
+                label="Call Me"),
+            png("LittleMiss/sheet-4.png", "💬 📱", "Text Me", "text me message phone little miss girl", count=6, index=1,
+                label="Text Me"),
+            png("LittleMiss/sheet-4.png", "✋ ⌚", "Wait", "wait hold on little miss girl", count=6, index=2,
+                label="Wait"),
+            png("LittleMiss/sheet-4.png", "✅ 💪", "Done", "done finished complete little miss girl", count=6, index=3,
+                label="Done"),
+            png("LittleMiss/sheet-4.png", "👍 ✅", "Yes", "yes ok agree little miss girl", count=6, index=4,
+                label="Yes"),
+            png("LittleMiss/sheet-4.png", "❌ ✋", "No", "no nope little miss girl", count=6, index=5,
+                label="No"),
+            png("LittleMiss/sheet-5.png", "🤔", "Maybe", "maybe hmm thinking little miss girl", count=6, index=0,
+                label="Maybe"),
+            png("LittleMiss/sheet-5.png", "🙏 🌸", "God Bless You", "god bless you blessing pray little miss girl", count=6, index=1,
+                label="God Bless You"),
+            png("LittleMiss/sheet-5.png", "💪 🎒", "Let's Go", "lets go little miss girl", count=6, index=2,
+                label="Let's Go"),
+            png("LittleMiss/sheet-5.png", "⏰ 👋", "Talk Later", "talk later ttyl little miss girl", count=6, index=3,
+                label="Talk Later"),
+            png("LittleMiss/sheet-5.png", "💗 😊", "Don't Worry", "dont worry relax little miss girl", count=6, index=4,
+                label="Don't Worry"),
+            png("LittleMiss/sheet-5.png", "😒 💭", "Bored", "bored boring little miss girl", count=6, index=5,
+                label="Bored"),
         ],
     },
 ]
@@ -1551,6 +1609,95 @@ def ordered_specs(pack):
     return free + pro
 
 
+def build_pack(pack, reference: Image.Image, seen: set) -> dict:
+    """Writes one category's sticker PNGs and WebPs, tray icon and card picture.
+    Returns its catalog entry. `seen` collects sticker ids, which must be unique."""
+    assert len(pack["stickers"]) <= 30, "WhatsApp packs need 3...30 stickers"
+    assert "free" in pack, f"{pack['id']}: say which stickers are free (\"all\" or {FREE_PER_CATEGORY} names)"
+    stickers = []
+    images = []
+    aspects = []
+    specs = ordered_specs(pack)
+    # The banner is picked by its place in the list as written above; find it after reordering.
+    banner_name = pack["stickers"][pack["banner_sticker"]]["name"] if "banner_sticker" in pack else None
+    for spec in specs:
+        slug = spec["name"].lower().replace("!", "").replace("'", "").replace("+", "and").replace("&", "and").replace("-", " ").replace("  ", " ").replace(" ", "-")
+        sticker_id = f"{pack['id']}-{slug}"
+        # The id is a file name and part of a URL, so keep it to a-z, 0-9 and "-".
+        assert all(ch.isascii() and (ch.isalnum() or ch == "-") for ch in sticker_id), sticker_id
+        assert sticker_id not in seen, sticker_id
+        seen.add(sticker_id)
+
+        if spec["kind"] == "fluent":
+            img = die_cut(fluent_image(spec["folder"], spec["skin"]))
+            source = "Microsoft Fluent Emoji (MIT)"
+        elif spec["kind"] == "text":
+            img = text_sticker(spec, pack)
+            source = "Text sticker, Fredoka font (OFL)"
+        elif spec["kind"] == "png":
+            img = die_cut(cut_png(spec["file"], spec.get("index"), spec.get("count"), spec.get("solid")), margin=SHEET_MARGIN)
+            source = f"Owner artwork ({spec['file']})"
+        elif spec["kind"] == "grid":
+            img = die_cut(cut_grid(spec["file"], spec["rows"])[spec["index"]], margin=SHEET_MARGIN)
+            source = f"Owner sticker sheet ({spec['file']})"
+        elif spec["kind"] == "sheet":
+            img = die_cut(cut_sheet(spec["file"])[spec["index"]], margin=SHEET_MARGIN)
+            source = f"Love sticker sheet ({spec['file']})"
+        else:
+            img = art_sticker(spec, reference)
+            source = "Stickers landing page illustration"
+
+        images.append(img)
+        box = img.getchannel("A").point(lambda v: 255 if v > 128 else 0).getbbox()
+        aspects.append((box[2] - box[0]) / (box[3] - box[1]))
+        # The artwork's area (plus a small gap) as fractions of the canvas: the app zooms
+        # wide tiles to it, so no part of a taller sticker is cut off.
+        art = [max(0, box[0] - SHEET_MARGIN), max(0, box[1] - SHEET_MARGIN),
+               min(STICKER_SIZE, box[2] + SHEET_MARGIN), min(STICKER_SIZE, box[3] + SHEET_MARGIN)]
+        art_box = [round(v / STICKER_SIZE, 4) for v in (art[0], art[1], art[2] - art[0], art[3] - art[1])]
+        png_size = save_png(img, LIBRARY / "png" / f"{sticker_id}.png", MAX_PNG_BYTES)
+        webp_size = save_webp(img, LIBRARY / "webp" / f"{sticker_id}.webp")
+        label = spec["label"].replace("\n", " ") if spec.get("label") else None
+        accessibility = (f'Sticker with text that reads "{label}" in English' if label
+                         else spec.get("description") or f"{spec['name']} sticker")
+        stickers.append({
+            "id": sticker_id,
+            "name": spec["name"],
+            "emojis": spec["emojis"][:3],
+            "keywords": spec["keywords"].split(),
+            "accessibilityText": accessibility[:125],
+            "artBox": art_box,
+            "free": spec["free"],
+            "source": source,
+        })
+        print(f"  {sticker_id:<34} png {png_size // 1024:>3} KB   webp {webp_size // 1024:>3} KB")
+
+    tray = fit(fluent_image(pack["tray"], False), TRAY_SIZE - 8)
+    tray_canvas = Image.new("RGBA", (TRAY_SIZE, TRAY_SIZE), (0, 0, 0, 0))
+    tray_canvas.paste(tray, ((TRAY_SIZE - tray.width) // 2, (TRAY_SIZE - tray.height) // 2), tray)
+    save_png(tray_canvas, LIBRARY / "tray" / f"{pack['id']}.png", MAX_TRAY_BYTES)
+
+    entry = {
+        "id": pack["id"],
+        "title": pack["title"],
+        "subtitle": pack["subtitle"],
+        "banner": f"Banner-{pack['id']}",
+        "colors": {"tint": pack["tint"], "top": pack["top"], "bottom": pack["bottom"]},
+        "wideStickers": sum(aspects) / len(aspects) > 1.3,   # the app shows these 2 per row
+        "stickers": stickers,
+    }
+
+    if pack["id"] in BANNER_BOXES:
+        banner = reference.crop(BANNER_BOXES[pack["id"]])
+    elif "banner_file" in pack:
+        # A picture made only for the category card (not one of its stickers).
+        banner = sticker_banner(die_cut(cut_png(pack["banner_file"]), margin=SHEET_MARGIN), pack)
+    else:
+        banner = sticker_banner(images[[sp["name"] for sp in specs].index(banner_name)], pack)
+    image_set(f"Banner-{pack['id']}", banner)
+    return entry
+
+
 def main() -> None:
     reference = Image.open(DESIGN / "LandingPage-reference.png").convert("RGB")
 
@@ -1566,85 +1713,7 @@ def main() -> None:
             # WhatsApp packs need at least 3 stickers: the category waits until it has them.
             print(f"  skipping {pack['id']}: {len(pack['stickers'])} sticker(s), needs 3 to appear")
             continue
-        assert len(pack["stickers"]) <= 30, "WhatsApp packs need 3...30 stickers"
-        assert "free" in pack, f"{pack['id']}: say which stickers are free (\"all\" or {FREE_PER_CATEGORY} names)"
-        stickers = []
-        images = []
-        aspects = []
-        specs = ordered_specs(pack)
-        # The banner is picked by its place in the list as written above; find it after reordering.
-        banner_name = pack["stickers"][pack["banner_sticker"]]["name"] if "banner_sticker" in pack else None
-        for spec in specs:
-            slug = spec["name"].lower().replace("!", "").replace("'", "").replace("+", "and").replace("&", "and").replace("-", " ").replace("  ", " ").replace(" ", "-")
-            sticker_id = f"{pack['id']}-{slug}"
-            # The id is a file name and part of a URL, so keep it to a-z, 0-9 and "-".
-            assert all(ch.isascii() and (ch.isalnum() or ch == "-") for ch in sticker_id), sticker_id
-            assert sticker_id not in seen, sticker_id
-            seen.add(sticker_id)
-
-            if spec["kind"] == "fluent":
-                img = die_cut(fluent_image(spec["folder"], spec["skin"]))
-                source = "Microsoft Fluent Emoji (MIT)"
-            elif spec["kind"] == "text":
-                img = text_sticker(spec, pack)
-                source = "Text sticker, Fredoka font (OFL)"
-            elif spec["kind"] == "png":
-                img = die_cut(cut_png(spec["file"], spec.get("index"), spec.get("count"), spec.get("solid")), margin=SHEET_MARGIN)
-                source = f"Owner artwork ({spec['file']})"
-            elif spec["kind"] == "grid":
-                img = die_cut(cut_grid(spec["file"], spec["rows"])[spec["index"]], margin=SHEET_MARGIN)
-                source = f"Owner sticker sheet ({spec['file']})"
-            elif spec["kind"] == "sheet":
-                img = die_cut(cut_sheet(spec["file"])[spec["index"]], margin=SHEET_MARGIN)
-                source = f"Love sticker sheet ({spec['file']})"
-            else:
-                img = art_sticker(spec, reference)
-                source = "Stickers landing page illustration"
-
-            images.append(img)
-            box = img.getchannel("A").point(lambda v: 255 if v > 128 else 0).getbbox()
-            aspects.append((box[2] - box[0]) / (box[3] - box[1]))
-            # The artwork's area (plus a small gap) as fractions of the canvas: the app zooms
-            # wide tiles to it, so no part of a taller sticker is cut off.
-            art = [max(0, box[0] - SHEET_MARGIN), max(0, box[1] - SHEET_MARGIN),
-                   min(STICKER_SIZE, box[2] + SHEET_MARGIN), min(STICKER_SIZE, box[3] + SHEET_MARGIN)]
-            art_box = [round(v / STICKER_SIZE, 4) for v in (art[0], art[1], art[2] - art[0], art[3] - art[1])]
-            png_size = save_png(img, LIBRARY / "png" / f"{sticker_id}.png", MAX_PNG_BYTES)
-            webp_size = save_webp(img, LIBRARY / "webp" / f"{sticker_id}.webp")
-            label = spec["label"].replace("\n", " ") if spec.get("label") else None
-            accessibility = (f'Sticker with text that reads "{label}" in English' if label
-                             else spec.get("description") or f"{spec['name']} sticker")
-            stickers.append({
-                "id": sticker_id,
-                "name": spec["name"],
-                "emojis": spec["emojis"][:3],
-                "keywords": spec["keywords"].split(),
-                "accessibilityText": accessibility[:125],
-                "artBox": art_box,
-                "free": spec["free"],
-                "source": source,
-            })
-            print(f"  {sticker_id:<34} png {png_size // 1024:>3} KB   webp {webp_size // 1024:>3} KB")
-
-        tray = fit(fluent_image(pack["tray"], False), TRAY_SIZE - 8)
-        tray_canvas = Image.new("RGBA", (TRAY_SIZE, TRAY_SIZE), (0, 0, 0, 0))
-        tray_canvas.paste(tray, ((TRAY_SIZE - tray.width) // 2, (TRAY_SIZE - tray.height) // 2), tray)
-        save_png(tray_canvas, LIBRARY / "tray" / f"{pack['id']}.png", MAX_TRAY_BYTES)
-
-        catalog["packs"].append({
-            "id": pack["id"],
-            "title": pack["title"],
-            "subtitle": pack["subtitle"],
-            "banner": f"Banner-{pack['id']}",
-            "colors": {"tint": pack["tint"], "top": pack["top"], "bottom": pack["bottom"]},
-            "wideStickers": sum(aspects) / len(aspects) > 1.3,   # the app shows these 2 per row
-            "stickers": stickers,
-        })
-
-        if pack["id"] in BANNER_BOXES:
-            image_set(f"Banner-{pack['id']}", reference.crop(BANNER_BOXES[pack["id"]]))
-        else:
-            image_set(f"Banner-{pack['id']}", sticker_banner(images[[sp["name"] for sp in specs].index(banner_name)], pack))
+        catalog["packs"].append(build_pack(pack, reference, seen))
 
     write_json(LIBRARY / "catalog.json", catalog)
 

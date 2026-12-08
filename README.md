@@ -1,7 +1,7 @@
 # Stickers 💖
 
-**Express more with cute stickers.** An iOS app (SwiftUI) with 17 sticker categories and
-383 stickers. You can copy, paste, drag or share any sticker into WhatsApp, iMessage
+**Express more with cute stickers.** An iOS app (SwiftUI) with 18 sticker categories and
+413 stickers. You can copy, paste, drag or share any sticker into WhatsApp, iMessage
 and other chat apps. The project also includes an iMessage sticker app and an
 "Add to WhatsApp" import for each category.
 
@@ -24,8 +24,9 @@ and other chat apps. The project also includes an iMessage sticker app and an
 | Encouragement | 24 | 6 free + 18 Pro |
 | Inspire | 24 | 6 free + 18 Pro |
 | Self-Love & Self-Care | 28 | 6 free + 22 Pro |
+| Little Miss | 30 | 6 free + 24 Pro |
 
-All artwork is your own. 156 stickers are free and 227 need **Stickers Pro**.
+All artwork is your own. 162 stickers are free and 251 need **Stickers Pro**.
 
 ---
 
@@ -178,6 +179,6 @@ WhatsApp warns that Xcode's PNG optimization can break its size limits.
   - Submit the Stickers Pro In-App Purchase together with the app version, so the
     reviewer can buy it (Guideline 2.1(b)). See section 3.
 - **Artwork credits** are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md):
-  every sticker (20 Love, 21 Friendship, 21 Sisters, 21 Family, 26 Emotions, 28 Self-Care, 21 Birthday, 24 Encouragement, 25 Celebrations, 12 Wishes, 29 Couples, 25 Lovers, 19 Poppy, 19 Pip, 27 Pip & Poppy, 21 Hearts and 24 Inspire),
+  every sticker (20 Love, 21 Friendship, 21 Sisters, 21 Family, 26 Emotions, 28 Self-Care, 21 Birthday, 24 Encouragement, 25 Celebrations, 12 Wishes, 29 Couples, 25 Lovers, 19 Poppy, 19 Pip, 27 Pip & Poppy, 21 Hearts and 24 Inspire and 30 Little Miss),
   the landing page pictures and the app icon come from your own designs. Only the small WhatsApp
   tray icons use Microsoft Fluent Emoji (MIT).
