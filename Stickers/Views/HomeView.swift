@@ -14,14 +14,16 @@ struct HomeView: View {
             VStack(spacing: 16) {
                 HeroHeader()
 
-                SearchField(text: $query, isFocused: $isSearching)
-                    .padding(.horizontal, 16)
-                    .padding(.bottom, 4)
+                VStack(alignment: .trailing, spacing: 8) {
+                    if !pro.hasPro {
+                        ProCrownButton { pro.showingPaywall = true }
+                    }
+                    SearchField(text: $query, isFocused: $isSearching)
+                }
+                .padding(.horizontal, 16)
+                .padding(.bottom, 4)
 
                 if trimmedQuery.isEmpty {
-                    if !pro.hasPro {
-                        ProBanner { pro.showingPaywall = true }
-                    }
                     ForEach(catalog.packs) { pack in
                         CategoryCard(pack: pack)
                     }
@@ -57,43 +59,28 @@ private struct HeroHeader: View {
     }
 }
 
-/// "Get Stickers Pro" card above the categories, shown until Pro is bought.
-private struct ProBanner: View {
+/// Small gold crown above the search bar that opens Stickers Pro. Hidden once Pro is bought.
+private struct ProCrownButton: View {
     let action: () -> Void
 
     var body: some View {
         Button(action: action) {
-            HStack(spacing: 12) {
+            HStack(spacing: 4) {
                 Image(systemName: "crown.fill")
-                    .font(.system(size: 24))
-                    .foregroundStyle(.white)
-                    .frame(width: 46, height: 46)
-                    .background(Circle().fill(LinearGradient(colors: [Color(hex: "#FFC94D"), Color(hex: "#F39A1E")],
-                                                             startPoint: .top, endPoint: .bottom)))
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("Get Stickers Pro")
-                        .font(Theme.rounded(.headline))
-                        .foregroundStyle(Theme.ink)
-                    Text("Unlock every sticker in every category")
-                        .font(Theme.rounded(.footnote, .medium))
-                        .foregroundStyle(Theme.secondaryInk)
-                }
-                Spacer(minLength: 0)
-                Image(systemName: "chevron.right")
-                    .font(.system(size: 15, weight: .bold))
-                    .foregroundStyle(Color(hex: "#F39A1E"))
+                    .font(.system(size: 12, weight: .bold))
+                Text("Pro")
+                    .font(Theme.rounded(.caption, .heavy))
             }
-            .padding(12)
-            .background(
-                RoundedRectangle(cornerRadius: 26, style: .continuous)
-                    .fill(LinearGradient(colors: [Color(hex: "#FFF3D6"), Color(hex: "#FFFAEE")],
-                                         startPoint: .topLeading, endPoint: .bottomTrailing))
-                    .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
-                        .stroke(.white.opacity(0.9), lineWidth: 1.5))
-                    .shadow(color: Color(hex: "#F39A1E").opacity(0.18), radius: 10, y: 4))
+            .foregroundStyle(.white)
+            .padding(.horizontal, 10)
+            .padding(.vertical, 5)
+            .background(Capsule().fill(LinearGradient(colors: [Color(hex: "#FFC94D"), Color(hex: "#F39A1E")],
+                                                     startPoint: .top, endPoint: .bottom)))
+            .overlay(Capsule().stroke(.white, lineWidth: 1.5))
+            .shadow(color: Color(hex: "#F39A1E").opacity(0.3), radius: 4, y: 2)
         }
         .buttonStyle(PressableStyle())
-        .padding(.horizontal, 16)
+        .accessibilityLabel("Stickers Pro")
         .accessibilityHint("Shows Stickers Pro")
     }
 }

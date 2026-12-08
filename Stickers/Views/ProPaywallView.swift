@@ -140,24 +140,3 @@ struct ProLockBadge: View {
             .accessibilityHidden(true)
     }
 }
-
-/// Little "FREE" or crown "PRO" tag for a category.
-struct CategoryTag: View {
-    let isFree: Bool
-
-    var body: some View {
-        HStack(spacing: 3) {
-            if !isFree {
-                Image(systemName: "crown.fill").font(.system(size: 8, weight: .bold))
-            }
-            Text(isFree ? "FREE" : "PRO")
-                .font(.system(size: 9, weight: .heavy, design: .rounded))
-        }
-        .foregroundStyle(.white)
-        .padding(.horizontal, 6)
-        .padding(.vertical, 2)
-        .background(Capsule().fill(isFree ? Color(hex: "#2DB56B") : Color(hex: "#F39A1E")))
-        .overlay(Capsule().stroke(.white, lineWidth: 1))
-        .accessibilityHidden(true)
-    }
-}
