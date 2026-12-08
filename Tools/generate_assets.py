@@ -976,6 +976,18 @@ PACKS = [
                 label="slow down you're doing great"),
         ],
     },
+    {
+        # New category: it appears in the app once it has 3 stickers (WhatsApp's minimum).
+        # When it has more than 6, pick its 6 free stickers here (now all are free).
+        "id": "littlemiss", "title": "Little Miss", "subtitle": "Sweet, sassy and cute",
+        "tint": "#D0459B", "top": "#FFE0F0", "bottom": "#FFF5FA", "ink": ["#F06AAE", "#A8327D"],
+        "tray": "Ribbon", "banner_sticker": 0,
+        "free": "all",
+        "stickers": [
+            png("LittleMiss/01-little-miss.png", "😉 🎀", "Little Miss", "little miss girl cute wink bow",
+                label="Little Miss"),
+        ],
+    },
 ]
 
 
@@ -1550,7 +1562,11 @@ def main() -> None:
     catalog = {"publisher": "Stickers App", "packs": []}
     seen = set()
     for pack in PACKS:
-        assert 3 <= len(pack["stickers"]) <= 30, "WhatsApp packs need 3...30 stickers"
+        if len(pack["stickers"]) < 3:
+            # WhatsApp packs need at least 3 stickers: the category waits until it has them.
+            print(f"  skipping {pack['id']}: {len(pack['stickers'])} sticker(s), needs 3 to appear")
+            continue
+        assert len(pack["stickers"]) <= 30, "WhatsApp packs need 3...30 stickers"
         assert "free" in pack, f"{pack['id']}: say which stickers are free (\"all\" or {FREE_PER_CATEGORY} names)"
         stickers = []
         images = []
